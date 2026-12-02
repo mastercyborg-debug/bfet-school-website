@@ -1,0 +1,94 @@
+
+import carimg1 from '../assets/images/hero/carimg1.jpg';
+import carimg2 from '../assets/images/hero/carimg2.jpg';
+import carimg3 from '../assets/images/hero/carimg3.jpg';
+function HeroCarousel() {
+  return (
+    <div
+      id="schoolCarousel"
+      className="carousel carousel-fade slide "
+      data-bs-ride="carousel"
+      data-bs-interval="8000"
+      data-bs-pause="hover"
+      data-bs-wrap="true"
+    >
+      <div className="carousel-inner">
+
+        <div className="carousel-item active">
+          <div className="hero-slide">
+            <img src={carimg1} alt="School environment" />
+
+            <div className="hero-overlay">
+              <div className="container">
+                <h1>Welcome to BFET</h1>
+                <p>
+                  Building confident, creative and future-ready learners.
+                </p>
+                <a href="#contact" className="btn btn-primary">
+                  Explore Admissions
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="carousel-item">
+          <div className="hero-slide">
+            <img src={carimg2} alt="School learning environment" />
+
+            <div className="hero-overlay">
+              <div className="container">
+                <h1>Excellence in Education</h1>
+                <p>
+                  Inspiring excellence through quality education and innovation.
+                </p>
+                <a href="#about" className="btn btn-primary">
+                  Discover More
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="carousel-item">
+          <div className="hero-slide">
+            <img src={carimg3} alt="School facilities" /> 
+            <div className="hero-overlay">
+              <div className="container">
+                <h1>State-of-the-Art Learning</h1>
+                <p>
+                  STEM labs, art studios, sports excellence and global certifications.
+                </p>
+                <a href="#features" className="btn btn-primary">
+                  Explore Our Facilities
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button
+        className="carousel-control-prev"
+        type="button"
+        data-bs-target="#schoolCarousel"
+        data-bs-slide="prev"
+      >
+        <span className="carousel-control-prev-icon"></span>
+      </button>
+
+      <button
+        className="carousel-control-next"
+        type="button"
+        data-bs-target="#schoolCarousel"
+        data-bs-slide="next"
+      >
+        <span className="carousel-control-next-icon"></span>
+      </button>
+
+    </div>
+  );
+}
+
+export default HeroCarousel;

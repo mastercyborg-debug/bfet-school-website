@@ -1,0 +1,96 @@
+/* Programme cards */
+
+.service-item {
+  height: 100%;
+  background: var(--bfet-light);
+  border-radius: var(--bfet-border-radius);
+  transition: var(--bfet-transition);
+}
+
+.service-item:hover {
+  background: var(--bfet-white);
+  transform: translateY(-8px);
+  box-shadow: var(--bfet-shadow);
+}
+
+.service-item i {
+  transition: var(--bfet-transition);
+}
+
+.service-item:hover i {
+  transform: scale(1.1);
+}
+
+/* Team cards */
+
+.team-item {
+  border-radius: var(--bfet-border-radius);
+  overflow: hidden;
+  transition: var(--bfet-transition);
+}
+
+.team-item:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--bfet-shadow);
+}
+
+.team-image {
+  height: 280px;
+}
+
+.team-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.team-item:hover .team-image img {
+  transform: scale(1.05);
+}
+
+/* Contact section */
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  background: var(--bfet-primary);
+  color: var(--bfet-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--bfet-border-radius);
+  margin-right: 18px;
+  font-size: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border-radius: 6px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.contact-map {
+  overflow: hidden;
+  border-radius: var(--bfet-border-radius);
+}
+
+/* Apply Now Button */
+.apply-btn {
+    background-color: #D4AF37;
+    color: #17202A;
+    border: 1px solid #D4AF37;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.apply-btn:hover {
+    background-color: #B8962E;
+    border-color: #B8962E;
+    color: #17202A;
+}

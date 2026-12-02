@@ -1,0 +1,58 @@
+/* =========================
+   BFET DESIGN VARIABLES
+========================= */
+
+:root {
+  /* Brand colours */
+  --bfet-primary: #184c2f;
+  --bfet-secondary: #162e44;
+  --bfet-gold: #c78f27;
+  --bfet-red: #9f2e1e;
+  --bfet-light: #f7f5f0;
+  --bfet-dark: #202522;
+  --bfet-white: #ffffff;
+
+  /* Bootstrap colour overrides */
+  --bs-primary: #184c2f;
+  --bs-secondary: #162e44;
+
+  /* Font families */
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Font sizes */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.5rem;
+  --fs-3xl: 2rem;
+  --fs-4xl: 2.5rem;
+  --fs-5xl: 3.5rem;
+
+  /* Font weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  /* Layout */
+  --bfet-container-width: 1320px;
+  --bfet-section-spacing: 80px;
+
+  /* Effects */
+  --bfet-border-radius: 8px;
+  --bfet-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --bfet-transition: 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    overflow-x: hidden;
+}

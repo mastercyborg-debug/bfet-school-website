@@ -1,0 +1,58 @@
+
+function ProgrammesSection() {
+  const programmes = [
+    { icon: 'fa-baby', title: 'Crèche Programme', detail: 'Age Group: 6 months – 18 months' },
+    { icon: 'fa-shapes', title: 'Pre-School', detail: 'Age Group: 18 months – 5 years' },
+    { icon: 'fa-school', title: 'Primary School', detail: 'Year 1 – 6' },
+    { icon: 'fa-graduation-cap', title: 'College', detail: 'Year 7 – 12 (JSS 1–3, SSS 1–3)' }
+  ];
+
+  return (
+    <section id="programmes" className="container-xxl py-5">
+      <div className="container">
+
+        {/* Section Heading */}
+        <div className="section-heading text-center mb-5">
+          <span className="section-label">WHAT WE OFFER</span>
+          <h2 className="mt-2 mb-3">
+            Discover Our Learning Programmes
+          </h2>
+          <p className="mx-auto">
+            Explore our educational programmes, thoughtfully designed
+            to nurture academic excellence, creativity and personal
+            development at every stage of learning.
+          </p>
+        </div>
+
+        {/* Programme Cards */}
+        <div className="row g-4">
+         {programmes.map((programme,index) => (
+        <div
+        className="col-lg-3 col-sm-6"
+        data-aos="fade-up"
+        data-aos-delay={index * 150}
+        key={programme.title}
+       >
+      <div className="service-item text-center pt-3">
+        <div className="p-4">
+          <i className={`fa-solid ${programme.icon} fa-3x text-primary mb-4`}></i>
+
+          <h5 className="mb-3">{programme.title}</h5>
+
+          <p>{programme.detail}</p>
+
+          <span className="text-primary fw-bold">
+            Learn More →
+          </span>
+        </div>
+      </div>
+    </div>
+  ))}
+</div>
+
+      </div>
+    </section>
+  );
+}
+
+export default ProgrammesSection;

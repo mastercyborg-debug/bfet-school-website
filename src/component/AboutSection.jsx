@@ -1,7 +1,3 @@
-import ethan from '../assets/images/staff/ethan.jpg';
-import leroy from '../assets/images/staff/leroy.jpg';
-import ludvig from '../assets/images/staff/ludvig.jpg';
-import payton from '../assets/images/staff/payton.jpg';
 import bfetlogo from "../assets/bfetlogo.png";
 
 import { Link } from 'react-router-dom';

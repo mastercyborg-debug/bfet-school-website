@@ -54,11 +54,11 @@ function NewsEvents() {
 
         {/* News Cards */}
         <div className="row g-4">
-          {newsItems.map((item,index) => (
+          {newsItems.map((item) => (
             <div className="col-lg-4 col-md-6" 
             key={item.title}
-            data-aos="fade-up"
-            data-aos-delay={index * 150}>
+            /*data-aos="fade-up"
+            data-aos-delay={index * 150}*/>
               <div className="news-card h-100">
 
                 <div className="news-image">

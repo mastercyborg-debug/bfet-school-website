@@ -1,8 +1,8 @@
 
-import ethan from '../assets/images/staff/ethan.jpg';
-import leroy from '../assets/images/staff/leroy.jpg';
-import ludvig from '../assets/images/staff/ludvig.jpg';
-import payton from '../assets/images/staff/payton.jpg';
+import ethan from '../assets/images/staff/ethan-testimonial.jpg';
+import leroy from '../assets/images/staff/leroy-testimonial.jpg';
+import ludvig from '../assets/images/staff/ludvig-testimonial.jpg';
+import payton from '../assets/images/staff/payton-testimonial.jpg';
 
 const testimonials = [
   {
@@ -80,6 +80,8 @@ function Testimonials() {
                     src={testimonial.image}
                     alt={testimonial.name}
                     className="testimonial-image rounded-circle mt-4 mb-3"
+                    loading="lazy"
+                    decoding="async"
                   />
 
                   <h5 className="mb-1">{testimonial.name}</h5>

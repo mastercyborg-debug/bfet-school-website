@@ -58,11 +58,11 @@ function TeamSection() {
 
         {/* Team Members */}
         <div className="row g-4">
-          {teamMembers.map((member,index) => (
+          {teamMembers.map((member) => (
             <div className="col-lg-3 col-md-6" 
             key={member.role}
-            data-aos="fade-up"
-            data-aos-delay={index * 150}>
+            /*//data-aos="fade-up"
+            //data-aos-delay={index * 150}*/>
               <div className="team-item h-100">
 
                 {/* Staff Image */}

@@ -1,9 +1,9 @@
 
 import { Link } from 'react-router-dom';
 
-import carimg1 from '../assets/images/hero/carimg1.jpg';
-import carimg2 from '../assets/images/hero/carimg2.jpg';
-import carimg3 from '../assets/images/hero/carimg3.jpg';
+import carimg1 from '../assets/images/staff/carimg1.webp';
+import carimg2 from '../assets/images/staff/carimg2.webp';
+import carimg3 from '../assets/images/staff/carimg3.webp';
 
 const newsItems = [
   {
@@ -66,6 +66,10 @@ function NewsEvents() {
                     src={item.image}
                     alt={item.title}
                     className="img-fluid w-100"
+                    loading="lazy"
+                    decoding='async'
+                    width="600"
+                    height="400"
                   />
                 </div>
 

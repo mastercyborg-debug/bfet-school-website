@@ -1,14 +1,14 @@
 
-import ethan from '../assets/images/staff/ethan.jpg';
-import leroy from '../assets/images/staff/leroy.jpg';
-import ludvig from '../assets/images/staff/ludvig.jpg';
-import payton from '../assets/images/staff/payton.jpg';
+import carimg1 from '../assets/images/staff/carimg1.webp';
+import carimg2 from '../assets/images/staff/carimg2.webp';
+import carimg3 from '../assets/images/staff/carimg3.webp';
+import carimg4 from '../assets/images/staff/carimg4.webp';
 
 const teamMembers = [
   {
     name: 'Staff Name',
     role: 'School Director',
-    image: ethan,
+    image: carimg1,
     facebook: '#',
     twitter: '#',
     instagram: '#'
@@ -16,7 +16,7 @@ const teamMembers = [
   {
     name: 'Staff Name',
     role: 'Head of Academics',
-    image: leroy,
+    image: carimg2,
     facebook: '#',
     twitter: '#',
     instagram: '#'
@@ -24,7 +24,7 @@ const teamMembers = [
   {
     name: 'Staff Name',
     role: 'Senior Teacher',
-    image: ludvig,
+    image: carimg3,
     facebook: '#',
     twitter: '#',
     instagram: '#'
@@ -32,7 +32,7 @@ const teamMembers = [
   {
     name: 'Staff Name',
     role: 'Administrator',
-    image: payton,
+    image: carimg4,
     facebook: '#',
     twitter: '#',
     instagram: '#'
@@ -71,6 +71,10 @@ function TeamSection() {
                     src={member.image}
                     alt={member.name}
                     className="img-fluid w-100"
+                    loading='lazy'
+                    decoding='async'
+                    width="600"
+                    height="750"
                   />
                 </div>
 

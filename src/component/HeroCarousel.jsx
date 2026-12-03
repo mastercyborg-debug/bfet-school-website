@@ -1,7 +1,7 @@
 
-import carimg1 from '../assets/images/hero/carimg1.jpg';
-import carimg2 from '../assets/images/hero/carimg2.jpg';
-import carimg3 from '../assets/images/hero/carimg3.jpg';
+import hero1 from '../assets/images/hero/hero1.webp';
+import hero2 from '../assets/images/hero/hero2.webp';
+import hero3 from '../assets/images/hero/hero3.webp';
 function HeroCarousel() {
   return (
     <div
@@ -16,7 +16,13 @@ function HeroCarousel() {
 
         <div className="carousel-item active">
           <div className="hero-slide">
-            <img src={carimg1} alt="School environment" />
+            <img src={hero1} alt="School environment" 
+            fetchPriority="high" 
+            loading='eager'
+            decoding='async'
+            width="1920"
+            height="800"
+            />
 
             <div className="hero-overlay">
               <div className="container">
@@ -34,7 +40,12 @@ function HeroCarousel() {
 
         <div className="carousel-item">
           <div className="hero-slide">
-            <img src={carimg2} alt="School learning environment" />
+            <img src={hero2} alt="School learning environment" 
+            loading='lazy'
+            decoding='async'
+            width="1920"
+            height="800"
+            />
 
             <div className="hero-overlay">
               <div className="container">
@@ -52,7 +63,12 @@ function HeroCarousel() {
 
         <div className="carousel-item">
           <div className="hero-slide">
-            <img src={carimg3} alt="School facilities" /> 
+            <img src={hero3} alt="School facilities" 
+            loading='lazy'
+            decoding='async'
+            width="1920"
+            height="800"
+            />
             <div className="hero-overlay">
               <div className="container">
                 <h1>State-of-the-Art Learning</h1>

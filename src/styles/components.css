@@ -2,7 +2,8 @@
 
 .service-item {
   height: 100%;
-  background: var(--bfet-light);
+  background: var(--bfet-white);
+  border: 1px solid #dce5e9;
   border-radius: var(--bfet-border-radius);
   transition: var(--bfet-transition);
 }
@@ -32,10 +33,6 @@
 .team-item:hover {
   transform: translateY(-6px);
   box-shadow: var(--bfet-shadow);
-}
-
-.team-image {
-  height: 280px;
 }
 
 .team-image img {

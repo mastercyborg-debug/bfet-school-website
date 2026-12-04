@@ -97,6 +97,7 @@
    TobBar section
 ========================= */
 .fa-map-marker-alt,
+.fa-clock,
 .fa-phone-alt,
 .fa-facebook-f,
 .fa-twitter,
@@ -108,11 +109,24 @@
 /* =========================
    navbar brand section
 ========================= */
+/* Navbar Logo */
 .navbar-logo {
   height: 55px;
   width: auto;
   object-fit: contain;
   vertical-align: middle;
+}
+
+/* Small screens */
+@media (max-width: 400px) {
+  .navbar-logo {
+    height: 42px;
+    margin-right: 8px !important;
+  }
+
+  .navbar-brand h2 {
+    font-size: 1.1rem;
+  }
 }
 
 /* Navigation Links */
@@ -137,6 +151,96 @@
   font-weight: 600;
   border-top-color: transparent;
   border-bottom-color: #d4af37;
+}
+
+.navbar {
+  flex-wrap: nowrap;
+  min-width: 75px;
+}
+
+.navbar-brand {
+  flex-shrink: 1;
+  min-width: 0;
+  margin-right: 0;
+}
+
+.navbar-brand h2 {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  font-size: 1.4rem;
+}
+
+.navbar-toggler {
+  flex-shrink: 0;
+  padding: 0.25rem 0.5rem;
+}
+.apply-btn {
+  flex-shrink: 0;
+  white-space: nowrap;
+  line-height: 1.5;
+  background-color: #C62828;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+
+  animation: applyPulse 2.5s ease-in-out infinite;
+  transform-origin: center;
+  transition:
+    background-color 0.3s ease;
+}
+
+/* Pulse animation */
+@keyframes applyPulse {
+  0%, 100% {
+   tansform: scale(1);
+   box-shadow: 0 0 0 0 rgba(199, 143, 39, 0.3);
+  }
+
+  50% {
+    transform: scale(1.04);
+   box-shadow: 0 0 15px 5px rgba(199, 143, 39, 0.3);
+  }
+}
+
+/* Hover effect */
+.apply-btn:hover {
+  background-color: #184C2F;
+  color: #fff;
+  animation-play-state: paused;
+  transform: scale(1.04);
+}
+/*
+@media (prefers-reduced-motion: reduce) {
+  .apply-btn {
+    animation: none;
+    transition: none;
+  }
+}
+*/
+
+
+
+/* =========================
+   Mobile Navbar
+========================= */
+@media (max-width: 991.98px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .navbar-brand {
+    margin-right: auto;
+  }
+
+  .navbar-collapse {
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .navbar-collapse .navbar-nav {
+    width: 100%;
+  }
 }
 
 /* =================================
@@ -202,7 +306,7 @@
 /* ABOUT SECTION */
 
 .about-section {
-  background-color: #ffffff;
+  background-color: var(--bfet-light);
 }
 
 .about-image-wrapper {
@@ -245,7 +349,7 @@
   color: var(--bfet-gold);
   font-weight: 700;
   letter-spacing: 2px;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .about-heading {
@@ -260,9 +364,9 @@
 }
 
 .about-content p {
-  color: #666666;
+  color:rgb(23, 32, 42);
   line-height: 1.8;
-  font-size: 15px;
+  font-size: 18px;
 }
 
 .about-highlight {
@@ -280,7 +384,7 @@
 
 .about-highlight p {
   margin: 0;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -337,7 +441,7 @@
 .section-label {
   display: inline-block;
   color: #d4af37;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -419,7 +523,7 @@
 
 .feature-card p {
   color: #666;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.7;
 }
 
@@ -490,7 +594,7 @@
 
 .testimonial-role {
   color: #888;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 #testimonialCarousel .carousel-control-prev,
@@ -517,7 +621,7 @@
   }
 
   .testimonial-text p {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .testimonial-quote {
@@ -537,6 +641,11 @@
 
 /* News Card */
 .news-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 360px;
+  margin-inline: auto;
   background-color: #fff;
   border: 1px solid #eee;
   border-radius: 8px;
@@ -554,7 +663,7 @@
 /* News Image */
 .news-image {
   width: 100%;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
 }
 
@@ -562,6 +671,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
   transition: transform 0.5s ease;
 }
 
@@ -572,8 +682,8 @@
 /* News Content */
 .news-content {
   display: flex;
+  flex: 1;
   flex-direction: column;
-  height: calc(100% - 230px);
 }
 
 .news-content h5 {
@@ -585,7 +695,7 @@
 
 .news-content p {
   color: #666;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.7;
 }
 
@@ -605,12 +715,24 @@
 
 /* Mobile Adjustments */
 @media (max-width: 576px) {
-  .news-image {
-    height: 210px;
+  .news-card {
+    max-width: 300px;
   }
 
-  .news-content {
-    height: auto;
+  .news-image {
+    aspect-ratio: 2 / 1;
+  }
+
+  .news-image img {
+    object-position: center 25%;
+  }
+
+  .news-content h5,
+  .news-content p {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
   }
 }
 
@@ -636,7 +758,7 @@
 /* Staff Image */
 .team-image {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 2 / 3;
   overflow: hidden;
 }
 
@@ -692,7 +814,7 @@
 
 .team-info p {
   color: #777;
-  font-size: 14px;
+  font-size: 16px;
   margin-bottom: 0;
 }
 
@@ -736,7 +858,7 @@
 
 .contact-info-item p {
   color: #666;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.7;
   margin-bottom: 0;
 }
@@ -774,7 +896,7 @@
 
 .contact-form .form-label {
   color: #17202a;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   margin-bottom: 8px;
 }
@@ -784,7 +906,7 @@
   border: 1px solid #e5e5e5;
   border-radius: 6px;
   padding: 14px 16px;
-  font-size: 14px;
+  font-size: 16px;
   transition:
     border-color 0.3s ease,
     box-shadow 0.3s ease;
@@ -844,6 +966,13 @@
   box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
 }
 
+@media (max-width: 767.98px) {
+  [data-aos="fade-left"],
+  [data-aos="fade-right"] {
+    transform: none !important;
+  }
+}
+
 .footer {
   background-color: #17202a;
   color: #b8c0c8;
@@ -891,7 +1020,7 @@
   align-items: flex-start;
   gap: 14px;
   margin-bottom: 18px;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.7;
 }
 
@@ -915,7 +1044,7 @@
   color: #b8c0c8;
   text-decoration: none;
   margin-bottom: 13px;
-  font-size: 14px;
+  font-size: 16px;
   transition: all 0.3s ease;
 }
 
@@ -932,7 +1061,7 @@
 
 .footer-description {
   color: #b8c0c8;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
 }
 
@@ -962,7 +1091,7 @@
 .copyright {
   background-color: #111820;
   color: #b8c0c8;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .footer-gold {
@@ -980,6 +1109,6 @@
   }
 
   .copyright {
-    font-size: 13px;
+    font-size: 16px;
   }
 }

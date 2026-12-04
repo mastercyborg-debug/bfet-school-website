@@ -42,14 +42,30 @@ function Testimonials() {
 
         {/* Section Heading */}
         <div className="section-heading text-center mb-5">
-          <span className="section-label">TESTIMONIALS</span>
-          <h2 className="mt-2 mb-3">
+
+          <span
+            className="section-label"
+            data-aos="fade-up"
+          >
+            TESTIMONIALS
+          </span>
+
+          <h2
+            className="mt-2 mb-3"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
             What Our Community Says
           </h2>
-          <p>
+
+          <p
+            data-aos="fade-up"
+            data-aos-delay="250"
+          >
             Hear from parents and students about their experiences
             at BFET Schools.
           </p>
+
         </div>
 
         {/* Testimonial Carousel */}
@@ -68,9 +84,19 @@ function Testimonials() {
               >
                 <div className="testimonial-item text-center mx-auto">
 
-                  <div className="testimonial-quote">“</div>
+                  <div
+                    className="testimonial-quote"
+                    data-aos="zoom-in"
+                    data-aos-once="false"
+                  >
+                    “
+                  </div>
 
-                  <div className="testimonial-text p-4 mx-auto">
+                  <div
+                    className="testimonial-text p-4 mx-auto"
+                    data-aos="fade-up"
+                    data-aos-once="false"
+                  >
                     <p className="mb-0">
                       {testimonial.message}
                     </p>
@@ -80,12 +106,27 @@ function Testimonials() {
                     src={testimonial.image}
                     alt={testimonial.name}
                     className="testimonial-image rounded-circle mt-4 mb-3"
-                    loading="lazy"
+                    loading={index === 0 ? 'eager' : 'lazy'}
                     decoding="async"
+                    data-aos="zoom-in"
+                    data-aos-once="false"
                   />
 
-                  <h5 className="mb-1">{testimonial.name}</h5>
-                  <p className="testimonial-role">{testimonial.role}</p>
+                  <h5
+                    className="mb-1"
+                    data-aos="fade-up"
+                    data-aos-once="false"
+                  >
+                    {testimonial.name}
+                  </h5>
+
+                  <p
+                    className="testimonial-role"
+                    data-aos="fade-up"
+                    data-aos-once="false"
+                  >
+                    {testimonial.role}
+                  </p>
 
                 </div>
               </div>

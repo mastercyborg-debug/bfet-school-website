@@ -6,9 +6,19 @@ function ContactSection() {
 
         {/* Section Heading */}
         <div className="section-heading text-center mb-5">
-          <span className="section-label">CONTACT US</span>
-          <h2 className="mt-2 mb-3">Get In Touch With Us</h2>
-          <p>
+          <span className="section-label" data-aos="fade-up">
+            CONTACT US
+          </span>
+
+          <h2
+            className="mt-2 mb-3"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
+            Get In Touch With Us
+          </h2>
+
+          <p data-aos="fade-up" data-aos-delay="250">
             Have questions about admissions or our programmes?
             We would be glad to hear from you.
           </p>
@@ -17,7 +27,11 @@ function ContactSection() {
         <div className="row g-5">
 
           {/* Contact Information */}
-          <div className="col-lg-5">
+          <div
+            className="col-lg-5"
+            data-aos="fade-right"
+            data-aos-duration="900"
+          >
             <h4 className="contact-heading mb-4">
               Contact Information
             </h4>
@@ -74,7 +88,11 @@ function ContactSection() {
             </div>
 
             {/* Google Map */}
-            <div className="contact-map mt-4">
+            <div
+              className="contact-map mt-4"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
               <iframe
                 title="BFET Schools Location"
                 src="https://www.google.com/maps?q=18%20Ero%20Family%20Street%2C%20Aboru%2C%20Iyana%20Ipaja%2C%20Lagos&output=embed"
@@ -87,7 +105,11 @@ function ContactSection() {
           </div>
 
           {/* Contact Form */}
-          <div className="col-lg-7">
+          <div
+            className="col-lg-7"
+            data-aos="fade-left"
+            data-aos-duration="900"
+          >
             <div className="contact-form">
 
               <h4 className="contact-heading mb-4">

@@ -5,7 +5,7 @@ import './styles/components.css';
 
 import { lazy, Suspense, useEffect } from 'react';
 import AOS from 'aos';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 
 import TopBar from './component/TopBar.jsx';
 import Navbar from './component/Navbar.jsx';
@@ -19,19 +19,31 @@ const Admissions = lazy(() => import('./pages/Admissions.jsx'));
 const News = lazy(() => import('./pages/News.jsx'));
 const Contact = lazy(() => import('./pages/Contact.jsx'));
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
+
 function App() {
 
   useEffect(() => {
     AOS.init({
-      duration: 500,
-      easing: 'ease-out',
+      duration: 700,
+      easing: 'ease-out-cubic',
       once: false,
-      offset: 0,
+      offset: 80,
+      mirror: false,
     });
   }, []);
 
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <TopBar />
       <Navbar />
 

@@ -1,8 +1,6 @@
+
 import bfetlogo from "../assets/bfetlogo.png";
-
-import { Link } from 'react-router-dom';
-
-
+import { Link } from "react-router-dom";
 
 function AboutSection() {
   return (
@@ -11,14 +9,23 @@ function AboutSection() {
         <div className="row align-items-center g-5">
 
           {/* School Image */}
-          <div className="col-lg-6">
+          <div
+            className="col-lg-6"
+            data-aos="fade-right"
+            data-aos-duration="900"
+          >
             <div className="about-image-wrapper">
               <img
                 src={bfetlogo}
-                alt="Students learning at BFET Schools"
+                alt="BFET Schools logo"
                 className="about-image img-fluid"
               />
-              <div className="about-experience">
+
+              <div
+                className="about-experience"
+                data-aos="zoom-in"
+                data-aos-delay="300"
+              >
                 <h2>Since</h2>
                 <h3>2010</h3>
               </div>
@@ -26,24 +33,36 @@ function AboutSection() {
           </div>
 
           {/* About Content */}
-          <div className="col-lg-6">
+          <div
+            className="col-lg-6"
+            data-aos="fade-left"
+            data-aos-duration="900"
+          >
             <div className="about-content">
 
-              <span className="about-label">
+              <span
+                className="about-label"
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
                 ABOUT BFET SCHOOLS
               </span>
 
-              <h2 className="about-heading mt-3 mb-4">
+              <h2
+                className="about-heading mt-3 mb-4"
+                data-aos="fade-up"
+                data-aos-delay="200"
+              >
                 Welcome to <span>BFET Schools</span>
               </h2>
 
-              <p>
+              <p data-aos="fade-up" data-aos-delay="300">
                 Since 2010, BFET Schools has been committed to providing
                 holistic education that combines strong Nigerian values
                 with a global perspective.
               </p>
 
-              <p>
+              <p data-aos="fade-up" data-aos-delay="400">
                 Our structured yet nurturing learning environment helps
                 every child discover and develop their unique potential.
                 With a teacher-to-student ratio of 1:12, personalised
@@ -55,14 +74,22 @@ function AboutSection() {
               {/* School Highlights */}
               <div className="row g-3 about-highlights mt-3">
 
-                <div className="col-6">
+                <div
+                  className="col-6"
+                  data-aos="fade-up"
+                  data-aos-delay="500"
+                >
                   <div className="about-highlight">
                     <h3>1:12</h3>
                     <p>Teacher-Student Ratio</p>
                   </div>
                 </div>
 
-                <div className="col-6">
+                <div
+                  className="col-6"
+                  data-aos="fade-up"
+                  data-aos-delay="600"
+                >
                   <div className="about-highlight">
                     <h3>2010</h3>
                     <p>Established</p>
@@ -71,10 +98,12 @@ function AboutSection() {
 
               </div>
 
-              <Link to="/about" className="btn about-btn mt-4">
-                Discover Our School
-                <i className="fa-solid fa-arrow-right ms-2"></i>
-              </Link>
+              <div data-aos="fade-up" data-aos-delay="700">
+                <Link to="/about" className="btn about-btn mt-4">
+                  Discover Our School
+                  <i className="fa-solid fa-arrow-right ms-2"></i>
+                </Link>
+              </div>
 
             </div>
           </div>
@@ -86,88 +115,3 @@ function AboutSection() {
 }
 
 export default AboutSection;
-
-/*function AboutSection() {
-  return (
-    <section id="about" className="container-xxl py-5">
-      <div className="container">
-        <div className="row g-5 align-items-center">
-          <div className="col-lg-6">
-            <h1 className="mb-4">
-              Learn More About Our Work And Our Cultural Activities
-            </h1>
-
-            <p>
-              Dear Students and Parents,
-              Welcome to BFET College! We are delighted to have you join our school community.
-              This handbook outlines our expectations, standards, and policies to ensure a safe,
-              respectful, and productive learning environment.
-            </p>
-
-            <p className="mb-4">
-              We are committed to the holistic development of every student and look forward
-              to a successful academic year together. Warm regards,
-            </p>
-
-            <div className="row g-4 align-items-center">
-              <div className="col-sm-6">
-                <a
-                  className="btn btn-primary rounded-pill py-3 px-5"
-                  href="#about"
-                >
-                  Read More
-                </a>
-              </div>
-
-              <div className="col-sm-6">
-                <div className="d-flex align-items-center">
-                  <img
-                    className="rounded-circle flex-shrink-0"
-                    src={ethan}
-                    alt="School representative"
-                    style={{ width: '45px', height: '45px', objectFit: 'cover' }}
-                  />
-                  <div className="ms-3">
-                    <h6 className="text-primary mb-1">Chairman</h6>
-                    <small>Engr. Adebola Lawrence Osatuyi</small>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-lg-6 about-img">
-            <div className="row">
-              <div className="col-12 text-center">
-                <img
-                  className="img-fluid w-75 rounded-circle bg-light p-3"
-                  src={leroy}
-                  alt="BFET Schools"
-                />
-              </div>
-
-              <div className="col-6 text-start" style={{ marginTop: '-150px' }}>
-                <img
-                  className="img-fluid w-100 rounded-circle bg-light p-3"
-                  src={ludvig}
-                  alt="School activities"
-                />
-              </div>
-
-              <div className="col-6 text-end" style={{ marginTop: '-150px' }}>
-                <img
-                  className="img-fluid w-100 rounded-circle bg-light p-3"
-                  src={payton}
-                  alt="School learning environment"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-export default AboutSection;
-*/

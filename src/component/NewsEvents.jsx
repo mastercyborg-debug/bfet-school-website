@@ -42,11 +42,19 @@ function NewsEvents() {
 
         {/* Section Heading */}
         <div className="section-heading text-center mb-5">
-          <span className="section-label">NEWS & EVENTS</span>
-          <h2 className="mt-2 mb-3">
+          <span className="section-label" data-aos="fade-up">
+            NEWS & EVENTS
+          </span>
+
+          <h2
+            className="mt-2 mb-3"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
             Latest From BFET Schools
           </h2>
-          <p>
+
+          <p data-aos="fade-up" data-aos-delay="250">
             Stay connected with the latest school news, upcoming events
             and activities happening in our learning community.
           </p>
@@ -54,11 +62,14 @@ function NewsEvents() {
 
         {/* News Cards */}
         <div className="row g-4">
-          {newsItems.map((item) => (
-            <div className="col-lg-4 col-md-6" 
-            key={item.title}
-            /*data-aos="fade-up"
-            data-aos-delay={index * 150}*/>
+          {newsItems.map((item, index) => (
+            <div
+              className="col-lg-4 col-md-6"
+              key={item.title}
+              data-aos="fade-up"
+              data-aos-delay={index * 150}
+              data-aos-duration="800"
+            >
               <div className="news-card h-100">
 
                 <div className="news-image">
@@ -67,13 +78,13 @@ function NewsEvents() {
                     alt={item.title}
                     className="img-fluid w-100"
                     loading="lazy"
-                    decoding='async'
-                    width="600"
-                    height="400"
+                    decoding="async"
+                    width="400"
+                    height="600"
                   />
                 </div>
 
-                <div className="news-content p-4">
+                <div className="news-content p-3">
                   <div className="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
                     <span className="badge bg-primary">
                       {item.category}
@@ -91,10 +102,7 @@ function NewsEvents() {
                     {item.description}
                   </p>
 
-                  <Link
-                    to={item.link}
-                    className="news-link"
-                  >
+                  <Link to={item.link} className="news-link">
                     Read More
                     <i className="fa-solid fa-arrow-right ms-2"></i>
                   </Link>
@@ -106,7 +114,11 @@ function NewsEvents() {
         </div>
 
         {/* View All Button */}
-        <div className="text-center mt-5">
+        <div
+          className="text-center mt-5"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
           <Link to="/news" className="btn btn-primary px-5 py-3">
             View All News
           </Link>

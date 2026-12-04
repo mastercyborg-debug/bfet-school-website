@@ -13,11 +13,27 @@ function ProgrammesSection() {
 
         {/* Section Heading */}
         <div className="section-heading text-center mb-5">
-          <span className="section-label">WHAT WE OFFER</span>
-          <h2 className="mt-2 mb-3">
+
+          <span
+            className="section-label"
+            data-aos="fade-up"
+          >
+            WHAT WE OFFER
+          </span>
+
+          <h2
+            className="mt-2 mb-3"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
             Discover Our Learning Programmes
           </h2>
-          <p className="mx-auto">
+
+          <p
+            className="mx-auto"
+            data-aos="fade-up"
+            data-aos-delay="250"
+          >
             Explore our educational programmes, thoughtfully designed
             to nurture academic excellence, creativity and personal
             development at every stage of learning.
@@ -26,29 +42,34 @@ function ProgrammesSection() {
 
         {/* Programme Cards */}
         <div className="row g-4">
-         {programmes.map((programme,index) => (
-        <div
-        className="col-lg-3 col-sm-6"
-        data-aos="fade-up"
-        data-aos-delay={index * 150}
-        key={programme.title}
-       >
-      <div className="service-item text-center pt-3">
-        <div className="p-4">
-          <i className={`fa-solid ${programme.icon} fa-3x text-primary mb-4`}></i>
+          {programmes.map((programme, index) => (
+            <div
+              className="col-lg-3 col-sm-6"
+              data-aos="fade-up"
+              data-aos-delay={index * 150}
+              data-aos-duration="800"
+              key={programme.title}
+            >
+              <div className="service-item text-center pt-3">
+                <div className="p-4">
 
-          <h5 className="mb-3">{programme.title}</h5>
+                  <i className={`fa-solid ${programme.icon} fa-3x text-primary mb-4`}></i>
 
-          <p>{programme.detail}</p>
+                  <h5 className="mb-3">
+                    {programme.title}
+                  </h5>
 
-          <span className="text-primary fw-bold">
-            Learn More →
-          </span>
+                  <p>{programme.detail}</p>
+
+                  <span className="text-primary fw-bold">
+                    Learn More →
+                  </span>
+
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
-      </div>
-    </div>
-  ))}
-</div>
 
       </div>
     </section>

@@ -46,23 +46,42 @@ function TeamSection() {
 
         {/* Section Heading */}
         <div className="section-heading text-center mb-5">
-          <span className="section-label">OUR TEAM</span>
-          <h2 className="mt-2 mb-3"data-aos="fade-down">
+
+          <span
+            className="section-label"
+            data-aos="fade-up"
+          >
+            OUR TEAM
+          </span>
+
+          <h2
+            className="mt-2 mb-3"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
             Meet Our Dedicated Team
           </h2>
-          <p>
+
+          <p
+            data-aos="fade-up"
+            data-aos-delay="250"
+          >
             Meet the dedicated professionals committed to nurturing
             talent and delivering quality education at BFET Schools.
           </p>
+
         </div>
 
         {/* Team Members */}
         <div className="row g-4">
-          {teamMembers.map((member) => (
-            <div className="col-lg-3 col-md-6" 
-            key={member.role}
-            /*//data-aos="fade-up"
-            //data-aos-delay={index * 150}*/>
+          {teamMembers.map((member, index) => (
+            <div
+              className="col-lg-3 col-md-6"
+              key={member.role}
+              data-aos="fade-up"
+              data-aos-delay={index * 150}
+              data-aos-duration="800"
+            >
               <div className="team-item h-100">
 
                 {/* Staff Image */}
@@ -71,10 +90,10 @@ function TeamSection() {
                     src={member.image}
                     alt={member.name}
                     className="img-fluid w-100"
-                    loading='lazy'
-                    decoding='async'
-                    width="600"
-                    height="750"
+                    loading="lazy"
+                    decoding="async"
+                    width="400"
+                    height="600"
                   />
                 </div>
 

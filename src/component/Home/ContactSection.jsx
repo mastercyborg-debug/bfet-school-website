@@ -1,4 +1,6 @@
 
+import { Clock3, Mail, MapPin, Phone, Send } from 'lucide-react';
+
 function ContactSection() {
   return (
     <section id="contact" className="container-xxl py-5">
@@ -40,7 +42,7 @@ function ContactSection() {
 
               <div className="contact-info-item">
                 <div className="contact-icon">
-                  <i className="fa-solid fa-location-dot"></i>
+                  <MapPin size={20} aria-hidden="true" />
                 </div>
                 <div>
                   <h6>Our Address</h6>
@@ -53,7 +55,7 @@ function ContactSection() {
 
               <div className="contact-info-item">
                 <div className="contact-icon">
-                  <i className="fa-solid fa-phone"></i>
+                  <Phone size={20} aria-hidden="true" />
                 </div>
                 <div>
                   <h6>Phone Number</h6>
@@ -67,7 +69,7 @@ function ContactSection() {
 
               <div className="contact-info-item">
                 <div className="contact-icon">
-                  <i className="fa-regular fa-clock"></i>
+                  <Clock3 size={20} aria-hidden="true" />
                 </div>
                 <div>
                   <h6>Opening Hours</h6>
@@ -77,7 +79,7 @@ function ContactSection() {
 
               <div className="contact-info-item">
                 <div className="contact-icon">
-                  <i className="fa-solid fa-envelope"></i>
+                  <Mail size={20} aria-hidden="true" />
                 </div>
                 <div>
                   <h6>Email Address</h6>
@@ -177,7 +179,7 @@ function ContactSection() {
                       type="submit"
                     >
                       Send Message
-                      <i className="fa-solid fa-paper-plane ms-2"></i>
+                      <Send className="ms-2" size={16} aria-hidden="true" />
                     </button>
                   </div>
 

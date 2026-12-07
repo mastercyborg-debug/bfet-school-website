@@ -1,33 +1,44 @@
 
+import {
+  BookOpen,
+  Calculator,
+  Languages,
+  Lightbulb,
+  Palette,
+  Star,
+  TreePine,
+  UsersRound,
+} from 'lucide-react';
+
 function PreschoolProgram() {
   const learningAreas = [
     {
-      icon: 'fa-book-open',
+      icon: BookOpen,
       title: 'Phonics and Early Reading',
       description: 'Building language awareness, sound recognition and early reading skills.'
     },
     {
-      icon: 'fa-calculator',
+      icon: Calculator,
       title: 'Early Numeracy',
       description: 'Introducing numbers and basic mathematical concepts through games and practical activities.'
     },
     {
-      icon: 'fa-palette',
+      icon: Palette,
       title: 'Creative Expression',
       description: 'Encouraging imagination and self-expression through arts and creative activities.'
     },
     {
-      icon: 'fa-language',
+      icon: Languages,
       title: 'French Language',
       description: 'Introducing children to basic French vocabulary and language experiences.'
     },
     {
-      icon: 'fa-tree',
+      icon: TreePine,
       title: 'Outdoor Exploration',
       description: 'Providing opportunities to explore, discover and learn from the environment.'
     },
     {
-      icon: 'fa-people-group',
+      icon: UsersRound,
       title: 'Social Development',
       description: 'Developing communication, cooperation and emotional awareness.'
     }
@@ -62,7 +73,7 @@ function PreschoolProgram() {
             </p>
 
             <div className="preschool-goal">
-              <i className="fa-solid fa-lightbulb"></i>
+              <Lightbulb size={24} aria-hidden="true" />
               <div>
                 <h3>Our Goal</h3>
                 <p>
@@ -84,20 +95,23 @@ function PreschoolProgram() {
               </p>
 
               <div className="row g-3">
-                {learningAreas.map((area, index) => (
-                  <div
-                    className="col-md-6"
-                    key={area.title}
-                    data-aos="fade-up"
-                    data-aos-delay={index * 60}
-                  >
-                    <div className="preschool-learning-item">
-                      <i className={`fa-solid ${area.icon}`}></i>
-                      <h4>{area.title}</h4>
-                      <p>{area.description}</p>
+                {learningAreas.map((area, index) => {
+                  const Icon = area.icon;
+                  return (
+                    <div
+                      className="col-md-6"
+                      key={area.title}
+                      data-aos="fade-up"
+                      data-aos-delay={index * 60}
+                    >
+                      <div className="preschool-learning-item">
+                        <Icon size={24} aria-hidden="true" />
+                        <h4>{area.title}</h4>
+                        <p>{area.description}</p>
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           </div>
@@ -107,7 +121,7 @@ function PreschoolProgram() {
         {/* Termly event */}
         <div className="preschool-showcase mt-5" data-aos="fade-up">
           <div className="preschool-showcase-icon">
-            <i className="fa-solid fa-star"></i>
+            <Star size={32} aria-hidden="true" />
           </div>
 
           <div>

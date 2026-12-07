@@ -1,5 +1,6 @@
 
 import { Link } from 'react-router-dom';
+import { ArrowRight, CalendarDays } from 'lucide-react';
 
 import carimg1 from '../../assets/images/staff/carimg1.webp';
 import carimg2 from '../../assets/images/staff/carimg2.webp';
@@ -91,7 +92,7 @@ function NewsEvents() {
                     </span>
 
                     <small className="text-muted">
-                      <i className="fa-regular fa-calendar me-2"></i>
+                      <CalendarDays className="me-2" size={14} aria-hidden="true" />
                       {item.date}
                     </small>
                   </div>
@@ -104,7 +105,7 @@ function NewsEvents() {
 
                   <Link to={item.link} className="news-link">
                     Read More
-                    <i className="fa-solid fa-arrow-right ms-2"></i>
+                    <ArrowRight className="ms-2" size={16} aria-hidden="true" />
                   </Link>
                 </div>
 

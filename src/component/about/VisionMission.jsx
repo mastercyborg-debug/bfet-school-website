@@ -1,3 +1,5 @@
+import { Eye, Target } from 'lucide-react';
+
 function VisionMission() {
   return (
     <section className="vision-mission-section py-5">
@@ -19,7 +21,7 @@ function VisionMission() {
           <div className="col-lg-6" data-aos="fade-right">
             <div className="vision-card">
               <div className="vision-icon">
-                <i className="fa-solid fa-eye"></i>
+                <Eye size={32} aria-hidden="true" />
               </div>
 
               <h3>Our Vision</h3>
@@ -36,7 +38,7 @@ function VisionMission() {
           <div className="col-lg-6" data-aos="fade-left">
             <div className="vision-card mission-card">
               <div className="vision-icon">
-                <i className="fa-solid fa-bullseye"></i>
+                <Target size={32} aria-hidden="true" />
               </div>
 
               <h3>Our Mission</h3>

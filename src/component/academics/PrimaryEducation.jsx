@@ -1,4 +1,6 @@
 
+import { BookOpen, Brain, Code2, UsersRound } from 'lucide-react';
+
 function PrimaryEducation() {
   const subjects = [
     'Mathematics',
@@ -13,17 +15,17 @@ function PrimaryEducation() {
 
   const programmes = [
     {
-      icon: 'fa-chess',
+      icon: Brain,
       title: 'Chess Club',
       description: 'Encouraging strategic thinking, concentration and decision-making.'
     },
     {
-      icon: 'fa-book-reader',
+      icon: BookOpen,
       title: 'Reading Champions',
       description: 'Developing reading confidence, comprehension and a love of books.'
     },
     {
-      icon: 'fa-code',
+      icon: Code2,
       title: 'Coding Saturdays',
       description: 'Introducing learners to technology, logical thinking and coding concepts.'
     }
@@ -66,7 +68,7 @@ function PrimaryEducation() {
             </p>
 
             <div className="primary-class-info">
-              <i className="fa-solid fa-users"></i>
+              <UsersRound size={22} aria-hidden="true" />
               <div>
                 <h3>Class Size</h3>
                 <p>
@@ -112,20 +114,23 @@ function PrimaryEducation() {
           </div>
 
           <div className="row g-4">
-            {programmes.map((programme, index) => (
-              <div
-                className="col-md-4"
-                key={programme.title}
-                data-aos="fade-up"
-                data-aos-delay={index * 100}
-              >
-                <div className="primary-programme-card">
-                  <i className={`fa-solid ${programme.icon}`}></i>
-                  <h4>{programme.title}</h4>
-                  <p>{programme.description}</p>
+            {programmes.map((programme, index) => {
+              const Icon = programme.icon;
+              return (
+                <div
+                  className="col-md-4"
+                  key={programme.title}
+                  data-aos="fade-up"
+                  data-aos-delay={index * 100}
+                >
+                  <div className="primary-programme-card">
+                    <Icon size={32} aria-hidden="true" />
+                    <h4>{programme.title}</h4>
+                    <p>{programme.description}</p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
 

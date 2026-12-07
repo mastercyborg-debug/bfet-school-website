@@ -1,6 +1,7 @@
 
 import bfetlogo from "../../assets/bfetlogo.png";
 import { Link, NavLink } from "react-router-dom";
+import { ArrowRight } from 'lucide-react';
 
 function Navbar() {
   return (
@@ -95,7 +96,7 @@ function Navbar() {
             className="btn apply-btn py-3 px-lg-4 d-none d-lg-block"
           >
             Apply Now
-            <i className="fa-solid fa-arrow-right ms-3"></i>
+            <ArrowRight className="ms-3" size={16} aria-hidden="true" />
           </Link>
 
         </div>

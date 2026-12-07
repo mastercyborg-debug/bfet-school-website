@@ -102,13 +102,7 @@
 /* =========================
    TobBar section
 ========================= */
-.fa-map-marker-alt,
-.fa-clock,
-.fa-phone-alt,
-.fa-facebook-f,
-.fa-twitter,
-.fa-instagram,
-.fa-linkedin-in {
+.topbar svg {
   color: var(--bfet-gold);
 }
 
@@ -155,7 +149,7 @@
   padding: 0;
 }
 
-.topbar a:hover i {
+.topbar a:hover svg {
   color: var(--bfet-white);
 }
 
@@ -542,19 +536,19 @@
   border-top-color: var(--bfet-secondary);
 }
 
-#programmes .service-item i {
+#programmes .service-item svg {
   color: var(--bfet-primary) !important;
 }
 
-#programmes .row > div:nth-child(4n + 2) .service-item i {
+#programmes .row > div:nth-child(4n + 2) .service-item svg {
   color: var(--bfet-gold) !important;
 }
 
-#programmes .row > div:nth-child(4n + 3) .service-item i {
+#programmes .row > div:nth-child(4n + 3) .service-item svg {
   color: var(--bfet-red) !important;
 }
 
-#programmes .row > div:nth-child(4n) .service-item i {
+#programmes .row > div:nth-child(4n) .service-item svg {
   color: var(--bfet-secondary) !important;
 }
 
@@ -658,8 +652,9 @@
     min-width: 48px;
   }
 
-  .feature-icon i {
-    font-size: 22px;
+  .feature-icon svg {
+    width: 22px;
+    height: 22px;
   }
 }
 
@@ -924,7 +919,7 @@
   transition: all 0.3s ease;
 }
 
-.team-social-link i {
+.team-social-link svg {
   color: var(--bfet-primary);
 }
 
@@ -934,7 +929,7 @@
   color: #fff;
 }
 
-.team-social-link:hover i {
+.team-social-link:hover svg {
   color: var(--bfet-white);
 }
 
@@ -1175,10 +1170,11 @@
   line-height: 1.7;
 }
 
-.footer-contact i {
+.footer-contact svg {
   color: var(--bfet-gold);
   margin-top: 4px;
   min-width: 16px;
+  flex-shrink: 0;
 }
 
 .footer-contact a {
@@ -1199,10 +1195,11 @@
   transition: all 0.3s ease;
 }
 
-.footer-link i {
+.footer-link svg {
   color: var(--bfet-gold);
   margin-right: 10px;
-  font-size: 12px;
+  width: 12px;
+  height: 12px;
 }
 
 .footer-link:hover {

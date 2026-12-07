@@ -1,4 +1,6 @@
 
+import { Baby, Check, Clock3, Heart, MessageCircle, Shapes } from 'lucide-react';
+
 function CrecheProgram() {
   const activities = [
     'Sensory play activities',
@@ -17,7 +19,7 @@ function CrecheProgram() {
           <div className="col-lg-6" data-aos="fade-right">
             <div className="creche-image">
               <div className="creche-image-content">
-                <i className="fa-solid fa-shapes"></i>
+                <Shapes size={40} aria-hidden="true" />
                 <span>The Nest</span>
                 <p>A nurturing beginning</p>
               </div>
@@ -45,7 +47,7 @@ function CrecheProgram() {
             </p>
 
             <div className="creche-philosophy">
-              <i className="fa-solid fa-heart"></i>
+              <Heart size={24} aria-hidden="true" />
               <div>
                 <h3>Our Philosophy</h3>
                 <p>
@@ -63,7 +65,7 @@ function CrecheProgram() {
             <ul className="creche-activities">
               {activities.map((activity) => (
                 <li key={activity}>
-                  <i className="fa-solid fa-check"></i>
+                  <Check size={16} aria-hidden="true" />
                   <span>{activity}</span>
                 </li>
               ))}
@@ -76,7 +78,7 @@ function CrecheProgram() {
         <div className="row g-4 mt-4">
           <div className="col-md-4" data-aos="fade-up">
             <div className="creche-info-card">
-              <i className="fa-solid fa-clock"></i>
+              <Clock3 size={28} aria-hidden="true" />
               <h3>Operating Hours</h3>
               <p>6:30 AM – 6:30 PM</p>
             </div>
@@ -84,7 +86,7 @@ function CrecheProgram() {
 
           <div className="col-md-4" data-aos="fade-up" data-aos-delay="100">
             <div className="creche-info-card">
-              <i className="fa-solid fa-comments"></i>
+              <MessageCircle size={28} aria-hidden="true" />
               <h3>Parent Communication</h3>
               <p>Daily developmental reports shared with parents.</p>
             </div>
@@ -92,7 +94,7 @@ function CrecheProgram() {
 
           <div className="col-md-4" data-aos="fade-up" data-aos-delay="200">
             <div className="creche-info-card">
-              <i className="fa-solid fa-hands-holding-child"></i>
+              <Baby size={28} aria-hidden="true" />
               <h3>Individual Attention</h3>
               <p>A caring environment focused on each child's needs.</p>
             </div>

@@ -1,8 +1,20 @@
 
+import {
+  Award,
+  BookOpen,
+  Briefcase,
+  Check,
+  FlaskConical,
+  Globe,
+  GraduationCap,
+  TrendingUp,
+  UserRound,
+} from 'lucide-react';
+
 function CollegeEducation() {
   const pathways = [
     {
-      icon: 'fa-flask',
+      icon: FlaskConical,
       title: 'Sciences',
       subjects: [
         'Physics',
@@ -12,7 +24,7 @@ function CollegeEducation() {
       ]
     },
     {
-      icon: 'fa-book-open',
+      icon: BookOpen,
       title: 'Humanities',
       subjects: [
         'Literature',
@@ -22,7 +34,7 @@ function CollegeEducation() {
       ]
     },
     {
-      icon: 'fa-chart-line',
+      icon: TrendingUp,
       title: 'Commercial Studies',
       subjects: [
         'Economics',
@@ -35,19 +47,19 @@ function CollegeEducation() {
 
   const opportunities = [
     {
-      icon: 'fa-user-tie',
+      icon: UserRound,
       title: 'Leadership Development',
       description:
         'Programmes that encourage responsibility, confidence and effective leadership.'
     },
     {
-      icon: 'fa-briefcase',
+      icon: Briefcase,
       title: 'Career Fairs',
       description:
         'Opportunities to explore different professions and engage with industry representatives.'
     },
     {
-      icon: 'fa-graduation-cap',
+      icon: GraduationCap,
       title: 'University Mentorship',
       description:
         'Guidance to help students explore university options and prepare for further education.'
@@ -86,7 +98,7 @@ function CollegeEducation() {
             <div className="college-exam-pathways">
               <div className="college-exam-item">
                 <div className="college-exam-icon">
-                  <i className="fa-solid fa-globe"></i>
+                  <Globe size={24} aria-hidden="true" />
                 </div>
                 <div>
                   <span>INTERNATIONAL EXAMINATION</span>
@@ -97,7 +109,7 @@ function CollegeEducation() {
 
               <div className="college-exam-item">
                 <div className="college-exam-icon">
-                  <i className="fa-solid fa-award"></i>
+                  <Award size={24} aria-hidden="true" />
                 </div>
                 <div>
                   <span>WEST AFRICAN EXAMINATION</span>
@@ -151,31 +163,34 @@ function CollegeEducation() {
           </div>
 
           <div className="row g-4">
-            {pathways.map((pathway, index) => (
-              <div
-                className="col-md-4"
-                key={pathway.title}
-                data-aos="fade-up"
-                data-aos-delay={index * 100}
-              >
-                <div className="college-subject-card">
-                  <div className="college-subject-icon">
-                    <i className={`fa-solid ${pathway.icon}`}></i>
+            {pathways.map((pathway, index) => {
+              const Icon = pathway.icon;
+              return (
+                <div
+                  className="col-md-4"
+                  key={pathway.title}
+                  data-aos="fade-up"
+                  data-aos-delay={index * 100}
+                >
+                  <div className="college-subject-card">
+                    <div className="college-subject-icon">
+                      <Icon size={28} aria-hidden="true" />
+                    </div>
+
+                    <h4>{pathway.title}</h4>
+
+                    <ul>
+                      {pathway.subjects.map((subject) => (
+                        <li key={subject}>
+                          <Check size={16} aria-hidden="true" />
+                          {subject}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
-
-                  <h4>{pathway.title}</h4>
-
-                  <ul>
-                    {pathway.subjects.map((subject) => (
-                      <li key={subject}>
-                        <i className="fa-solid fa-check"></i>
-                        {subject}
-                      </li>
-                    ))}
-                  </ul>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
 
@@ -193,20 +208,23 @@ function CollegeEducation() {
           </div>
 
           <div className="row g-4">
-            {opportunities.map((item, index) => (
-              <div
-                className="col-md-4"
-                key={item.title}
-                data-aos="fade-up"
-                data-aos-delay={index * 100}
-              >
-                <div className="college-opportunity-card">
-                  <i className={`fa-solid ${item.icon}`}></i>
-                  <h4>{item.title}</h4>
-                  <p>{item.description}</p>
+            {opportunities.map((item, index) => {
+              const Icon = item.icon;
+              return (
+                <div
+                  className="col-md-4"
+                  key={item.title}
+                  data-aos="fade-up"
+                  data-aos-delay={index * 100}
+                >
+                  <div className="college-opportunity-card">
+                    <Icon size={32} aria-hidden="true" />
+                    <h4>{item.title}</h4>
+                    <p>{item.description}</p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
 

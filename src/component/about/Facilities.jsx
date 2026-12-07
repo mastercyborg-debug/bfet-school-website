@@ -1,3 +1,15 @@
+import {
+  BookOpen,
+  Bus,
+  Check,
+  FlaskConical,
+  Palette,
+  Presentation,
+  Stethoscope,
+  Trophy,
+  Waves,
+} from 'lucide-react';
+
 function Facilities() {
   const facilities = [
     {
@@ -6,7 +18,7 @@ function Facilities() {
       description:
         'Technology-supported classrooms equipped with interactive whiteboards to create engaging learning experiences.',
       color: 'facility-green',
-      icon: 'fa-chalkboard-user'
+      icon: Presentation
     },
     {
       number: '02',
@@ -14,7 +26,7 @@ function Facilities() {
       description:
         'A resource-rich learning environment that encourages independent research, reading and discovery.',
       color: 'facility-blue',
-      icon: 'fa-book-open'
+      icon: BookOpen
     },
     {
       number: '03',
@@ -22,7 +34,7 @@ function Facilities() {
       description:
         'Practical learning spaces where students explore scientific concepts, technology and innovation.',
       color: 'facility-gold',
-      icon: 'fa-flask'
+      icon: FlaskConical
     },
     {
       number: '04',
@@ -30,7 +42,7 @@ function Facilities() {
       description:
         'A dedicated space for swimming activities, physical development and recreational learning.',
       color: 'facility-red',
-      icon: 'fa-person-swimming'
+      icon: Waves
     },
     {
       number: '05',
@@ -38,7 +50,7 @@ function Facilities() {
       description:
         'Creative spaces where students develop artistic skills, express ideas and explore their talents.',
       color: 'facility-blue',
-      icon: 'fa-palette'
+      icon: Palette
     },
     {
       number: '06',
@@ -46,7 +58,7 @@ function Facilities() {
       description:
         'An environment that supports physical education, teamwork and sporting activities.',
       color: 'facility-green',
-      icon: 'fa-volleyball'
+      icon: Trophy
     },
     {
       number: '07',
@@ -54,7 +66,7 @@ function Facilities() {
       description:
         'A dedicated health support facility with an on-site nurse for student wellbeing.',
       color: 'facility-red',
-      icon: 'fa-kit-medical'
+      icon: Stethoscope
     },
     {
       number: '08',
@@ -62,7 +74,7 @@ function Facilities() {
       description:
         'A school transport system designed to support students travelling to and from school.',
       color: 'facility-gold',
-      icon: 'fa-bus'
+      icon: Bus
     }
   ];
 
@@ -93,31 +105,34 @@ function Facilities() {
         </div>
 
         <div className="row g-4">
-          {facilities.map((facility, index) => (
-            <div
-              className="col-md-6 col-lg-4"
-              key={facility.number}
-              data-aos="fade-up"
-              data-aos-delay={index * 60}
-            >
-              <div className="facility-showcase">
+          {facilities.map((facility, index) => {
+            const Icon = facility.icon;
+            return (
+              <div
+                className="col-md-6 col-lg-4"
+                key={facility.number}
+                data-aos="fade-up"
+                data-aos-delay={index * 60}
+              >
+                <div className="facility-showcase">
 
-                <div className={`facility-image ${facility.color}`}>
-                  <span className="facility-number">
-                    {facility.number}
-                  </span>
+                  <div className={`facility-image ${facility.color}`}>
+                    <span className="facility-number">
+                      {facility.number}
+                    </span>
 
-                  <i className={`fa-solid ${facility.icon}`}></i>
+                    <Icon size={48} strokeWidth={1.6} aria-hidden="true" />
+                  </div>
+
+                  <div className="facility-details">
+                    <h3>{facility.title}</h3>
+                    <p>{facility.description}</p>
+                  </div>
+
                 </div>
-
-                <div className="facility-details">
-                  <h3>{facility.title}</h3>
-                  <p>{facility.description}</p>
-                </div>
-
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         <div className="safety-section mt-5" data-aos="fade-up">
@@ -139,7 +154,7 @@ function Facilities() {
               <ul className="safety-list">
                 {safetyMeasures.map((measure) => (
                   <li key={measure}>
-                    <i className="fa-solid fa-check"></i>
+                    <Check size={18} aria-hidden="true" />
                     <span>{measure}</span>
                   </li>
                 ))}

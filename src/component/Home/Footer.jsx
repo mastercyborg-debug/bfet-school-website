@@ -1,5 +1,12 @@
 import { Link } from 'react-router-dom';
 import schoolLogo from '../../assets/bfetlogo.png';
+import { ChevronRight, Clock3, MapPin, Phone } from 'lucide-react';
+import {
+  FacebookLogo,
+  InstagramLogo,
+  XLogo,
+  YoutubeLogo,
+} from '@phosphor-icons/react';
 
 function Footer() {
 const currentYear = new Date().getFullYear();
@@ -36,17 +43,17 @@ return (
           </div>
 
           <p className="footer-contact">
-            <i className="fa-solid fa-location-dot"></i>
+            <MapPin size={16} aria-hidden="true" />
             <span>18, Ero Family Street, Aboru, Iyana Ipaja, Lagos.</span>
           </p>
 
           <p className="footer-contact">
-            <i className="fa-solid fa-phone"></i>
+            <Phone size={16} aria-hidden="true" />
             <a href="tel:+234808488729">+234 808488729</a>
           </p>
 
           <p className="footer-contact">
-            <i className="fa-regular fa-clock"></i>
+            <Clock3 size={16} aria-hidden="true" />
             <span>Mon – Fri: 6:30 AM – 6:30 PM</span>
           </p>
         </div>
@@ -61,7 +68,7 @@ return (
               className="footer-link"
               to={link.path}
             >
-              <i className="fa-solid fa-angle-right"></i>
+              <ChevronRight size={16} aria-hidden="true" />
               {link.name}
             </Link>
           ))}
@@ -77,13 +84,13 @@ return (
               className="footer-link"
               to={link.path}
             >
-              <i className="fa-solid fa-angle-right"></i>
+              <ChevronRight size={16} aria-hidden="true" />
               {link.name}
             </Link>
           ))}
 
           <Link className="footer-link" to="/gallery">
-            <i className="fa-solid fa-angle-right"></i>
+            <ChevronRight size={16} aria-hidden="true" />
             School Gallery
           </Link>
         </div>
@@ -101,19 +108,19 @@ return (
 
           <div className="footer-social">
             <a href="#" aria-label="Facebook">
-              <i className="fa-brands fa-facebook-f"></i>
+              <FacebookLogo size={18} weight="fill" aria-hidden="true" />
             </a>
 
             <a href="#" aria-label="Instagram">
-              <i className="fa-brands fa-instagram"></i>
+              <InstagramLogo size={18} weight="fill" aria-hidden="true" />
             </a>
 
             <a href="#" aria-label="X">
-              <i className="fa-brands fa-x-twitter"></i>
+              <XLogo size={18} weight="fill" aria-hidden="true" />
             </a>
 
             <a href="#" aria-label="YouTube">
-              <i className="fa-brands fa-youtube"></i>
+              <YoutubeLogo size={18} weight="fill" aria-hidden="true" />
             </a>
           </div>
         </div>

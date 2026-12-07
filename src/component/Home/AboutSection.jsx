@@ -1,6 +1,7 @@
 
 import bfetlogo from "../../assets/bfetlogo.png";
 import { Link } from "react-router-dom";
+import { ArrowRight } from 'lucide-react';
 
 function AboutSection() {
   return (
@@ -101,7 +102,7 @@ function AboutSection() {
               <div data-aos="fade-up" data-aos-delay="700">
                 <Link to="/about" className="btn about-btn mt-4">
                   Discover Our School
-                  <i className="fa-solid fa-arrow-right ms-2"></i>
+                  <ArrowRight className="ms-2" size={16} aria-hidden="true" />
                 </Link>
               </div>
 

@@ -1,4 +1,6 @@
 
+import { Laptop, Lightbulb, UsersRound } from 'lucide-react';
+
 function LearningApproach() {
   const approaches = [
     {
@@ -6,21 +8,21 @@ function LearningApproach() {
       title: 'Inquiry-Based Learning',
       description:
         'Learners are encouraged to ask questions, explore ideas and develop critical thinking skills. We aim to help students understand concepts rather than simply memorise information.',
-      icon: 'fa-solid fa-lightbulb',
+      icon: Lightbulb,
     },
     {
       number: '02',
       title: 'Practical and Technology-Supported Learning',
       description:
         'Learning is strengthened through practical activities, creative exploration and the use of technology. Students are encouraged to develop problem-solving skills and apply their knowledge.',
-      icon: 'fa-solid fa-laptop-code',
+      icon: Laptop,
     },
     {
       number: '03',
       title: 'Character and Personal Development',
       description:
         'Academic growth is supported by values such as integrity, responsibility, resilience, empathy and respect. We encourage learners to become confident and responsible members of society.',
-      icon: 'fa-solid fa-people-group',
+      icon: UsersRound,
     },
   ];
 
@@ -38,24 +40,27 @@ function LearningApproach() {
         </div>
 
         <div className="row g-4">
-          {approaches.map((approach) => (
-            <div className="col-lg-4 col-md-6" key={approach.number}>
-              <div
-                className="learning-approach-card h-100"
-                data-aos="fade-up"
-              >
-                <div className="learning-card-top">
-                  <span className="learning-number">
-                    {approach.number}
-                  </span>
-                  <i className={approach.icon}></i>
-                </div>
+          {approaches.map((approach) => {
+            const Icon = approach.icon;
+            return (
+              <div className="col-lg-4 col-md-6" key={approach.number}>
+                <div
+                  className="learning-approach-card h-100"
+                  data-aos="fade-up"
+                >
+                  <div className="learning-card-top">
+                    <span className="learning-number">
+                      {approach.number}
+                    </span>
+                    <Icon size={24} aria-hidden="true" />
+                  </div>
 
-                <h3>{approach.title}</h3>
-                <p>{approach.description}</p>
+                  <h3>{approach.title}</h3>
+                  <p>{approach.description}</p>
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

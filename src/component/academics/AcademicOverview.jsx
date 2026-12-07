@@ -1,4 +1,6 @@
 
+import { Award, BookOpen, GraduationCap, Globe } from 'lucide-react';
+
 function AcademicOverview() {
   const certifications = [
     {
@@ -6,14 +8,14 @@ function AcademicOverview() {
       name: 'Pearson IGCSE',
       description:
         'International examination pathway for students following the relevant secondary programme.',
-      icon: 'fa-graduation-cap'
+      icon: GraduationCap
     },
     {
       level: 'Grades 11–12',
       name: 'WASSCE',
       description:
         'West African Senior School Certificate Examination pathway for senior secondary students.',
-      icon: 'fa-certificate'
+      icon: Award
     }
   ];
 
@@ -44,7 +46,7 @@ function AcademicOverview() {
 
             <div className="curriculum-highlight">
               <div className="curriculum-icon">
-                <i className="fa-solid fa-book-open"></i>
+                <BookOpen size={24} aria-hidden="true" />
               </div>
 
               <div>
@@ -58,7 +60,7 @@ function AcademicOverview() {
 
             <div className="curriculum-highlight">
               <div className="curriculum-icon">
-                <i className="fa-solid fa-globe"></i>
+                <Globe size={24} aria-hidden="true" />
               </div>
 
               <div>
@@ -82,22 +84,25 @@ function AcademicOverview() {
 
               <h3>Certifications Offered</h3>
 
-              {certifications.map((item) => (
-                <div
-                  className="certification-item"
-                  key={item.name}
-                >
-                  <div className="certification-icon">
-                    <i className={`fa-solid ${item.icon}`}></i>
-                  </div>
+              {certifications.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <div
+                    className="certification-item"
+                    key={item.name}
+                  >
+                    <div className="certification-icon">
+                      <Icon size={24} aria-hidden="true" />
+                    </div>
 
-                  <div className="certification-content">
-                    <span>{item.level}</span>
-                    <h4>{item.name}</h4>
-                    <p>{item.description}</p>
+                    <div className="certification-content">
+                      <span>{item.level}</span>
+                      <h4>{item.name}</h4>
+                      <p>{item.description}</p>
+                    </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
 
             </div>
           </div>

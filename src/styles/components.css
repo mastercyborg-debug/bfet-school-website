@@ -14,11 +14,11 @@
   box-shadow: var(--bfet-shadow);
 }
 
-.service-item i {
+.service-item svg {
   transition: var(--bfet-transition);
 }
 
-.service-item:hover i {
+.service-item:hover svg {
   transform: scale(1.1);
 }
 
@@ -701,8 +701,9 @@
   overflow: hidden;
 }
 
-.facility-image > i {
-  font-size: 65px;
+.facility-image > svg {
+  width: 65px;
+  height: 65px;
   color: rgba(255, 255, 255, 0.9);
 }
 
@@ -791,9 +792,10 @@
   border-bottom: 0;
 }
 
-.safety-list i {
+.safety-list svg {
   color: var(--gold);
   margin-top: 5px;
+  flex-shrink: 0;
 }
 
 @media (max-width: 767px) {
@@ -1251,11 +1253,12 @@
   color: #fff;
 }
 
-.creche-image-content i {
+.creche-image-content svg {
   display: block;
   color: var(--gold);
-  font-size: 65px;
-  margin-bottom: 20px;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
 }
 
 .creche-image-content span {
@@ -1291,10 +1294,12 @@
   margin: 25px 0;
 }
 
-.creche-philosophy > i {
+.creche-philosophy > svg {
   color: var(--primary);
-  font-size: 25px;
+  width: 25px;
+  height: 25px;
   margin-top: 5px;
+  flex-shrink: 0;
 }
 
 .creche-philosophy h3 {
@@ -1333,9 +1338,10 @@
   font-size: 15px;
 }
 
-.creche-activities li i {
+.creche-activities li svg {
   color: var(--primary);
   margin-top: 5px;
+  flex-shrink: 0;
 }
 
 .creche-info-card {
@@ -1347,10 +1353,12 @@
   border-bottom: 3px solid var(--gold);
 }
 
-.creche-info-card > i {
+.creche-info-card > svg {
   color: var(--primary);
-  font-size: 28px;
-  margin-bottom: 15px;
+  width: 28px;
+  height: 28px;
+  display: block;
+  margin: 0 auto 15px;
 }
 
 .creche-info-card h3 {
@@ -1410,10 +1418,12 @@
   border-left: 4px solid var(--gold);
 }
 
-.preschool-goal > i {
+.preschool-goal > svg {
   color: var(--gold);
-  font-size: 25px;
+  width: 25px;
+  height: 25px;
   margin-top: 5px;
+  flex-shrink: 0;
 }
 
 .preschool-goal h3 {
@@ -1458,9 +1468,11 @@
   border-bottom: 2px solid var(--gold);
 }
 
-.preschool-learning-item > i {
+.preschool-learning-item > svg {
   color: var(--primary);
-  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  display: block;
   margin-bottom: 15px;
 }
 
@@ -1574,10 +1586,12 @@
   border-left: 4px solid var(--gold);
 }
 
-.primary-class-info > i {
+.primary-class-info > svg {
   color: var(--primary);
-  font-size: 25px;
+  width: 25px;
+  height: 25px;
   margin-top: 5px;
+  flex-shrink: 0;
 }
 
 .primary-class-info h3 {
@@ -1670,9 +1684,11 @@
   border-radius: 7px;
 }
 
-.primary-programme-card > i {
+.primary-programme-card > svg {
   color: var(--primary);
-  font-size: 30px;
+  width: 30px;
+  height: 30px;
+  display: block;
   margin-bottom: 18px;
 }
 
@@ -1954,9 +1970,10 @@
   border-bottom: 0;
 }
 
-.college-subject-card li i {
+.college-subject-card li svg {
   color: var(--primary);
   margin-top: 4px;
+  flex-shrink: 0;
 }
 
 .college-opportunities {
@@ -1973,9 +1990,11 @@
   border-radius: 8px;
 }
 
-.college-opportunity-card > i {
+.college-opportunity-card > svg {
   color: var(--gold);
-  font-size: 28px;
+  width: 28px;
+  height: 28px;
+  display: block;
   margin-bottom: 15px;
 }
 
@@ -2061,16 +2080,13 @@
   font-weight: 800;
 }
 
-.learning-card-top i {
+.learning-card-top svg {
   width: 55px;
   height: 55px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  padding: 15px;
   background: rgba(24, 76, 47, 0.09);
   color: var(--primary);
   border-radius: 50%;
-  font-size: 23px;
 }
 
 .learning-approach-card h3 {

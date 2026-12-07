@@ -1,4 +1,6 @@
 
+import { UserRound } from 'lucide-react';
+
 function BoardOfGovernors() {
   const governors = [
     {
@@ -63,7 +65,7 @@ function BoardOfGovernors() {
               </div>
 
               <div className="board-member-icon">
-                <i className="fa-solid fa-user-tie"></i>
+                <UserRound size={24} aria-hidden="true" />
               </div>
             </div>
           ))}

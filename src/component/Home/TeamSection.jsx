@@ -1,4 +1,5 @@
 
+import { FacebookLogo, InstagramLogo, TwitterLogo } from '@phosphor-icons/react';
 import carimg1 from '../../assets/images/staff/carimg1.webp';
 import carimg2 from '../../assets/images/staff/carimg2.webp';
 import carimg3 from '../../assets/images/staff/carimg3.webp';
@@ -104,7 +105,7 @@ function TeamSection() {
                     aria-label={`${member.name} Facebook`}
                     className="team-social-link"
                   >
-                    <i className="fa-brands fa-facebook-f"></i>
+                    <FacebookLogo size={16} weight="fill" aria-hidden="true" />
                   </a>
 
                   <a
@@ -112,7 +113,7 @@ function TeamSection() {
                     aria-label={`${member.name} Twitter`}
                     className="team-social-link"
                   >
-                    <i className="fa-brands fa-twitter"></i>
+                    <TwitterLogo size={16} weight="fill" aria-hidden="true" />
                   </a>
 
                   <a
@@ -120,7 +121,7 @@ function TeamSection() {
                     aria-label={`${member.name} Instagram`}
                     className="team-social-link"
                   >
-                    <i className="fa-brands fa-instagram"></i>
+                    <InstagramLogo size={16} weight="fill" aria-hidden="true" />
                   </a>
                 </div>
 

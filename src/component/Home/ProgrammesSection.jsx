@@ -1,10 +1,12 @@
 
+import { Baby, GraduationCap, School, Shapes } from 'lucide-react';
+
 function ProgrammesSection() {
   const programmes = [
-    { icon: 'fa-baby', title: 'Crèche Programme', detail: 'Age Group: 6 months – 18 months' },
-    { icon: 'fa-shapes', title: 'Pre-School', detail: 'Age Group: 18 months – 5 years' },
-    { icon: 'fa-school', title: 'Primary School', detail: 'Year 1 – 6' },
-    { icon: 'fa-graduation-cap', title: 'College', detail: 'Year 7 – 12 (JSS 1–3, SSS 1–3)' }
+    { icon: Baby, title: 'Crèche Programme', detail: 'Age Group: 6 months – 18 months' },
+    { icon: Shapes, title: 'Pre-School', detail: 'Age Group: 18 months – 5 years' },
+    { icon: School, title: 'Primary School', detail: 'Year 1 – 6' },
+    { icon: GraduationCap, title: 'College', detail: 'Year 7 – 12 (JSS 1–3, SSS 1–3)' }
   ];
 
   return (
@@ -42,33 +44,39 @@ function ProgrammesSection() {
 
         {/* Programme Cards */}
         <div className="row g-4">
-          {programmes.map((programme, index) => (
-            <div
-              className="col-lg-3 col-sm-6"
-              data-aos="fade-up"
-              data-aos-delay={index * 150}
-              data-aos-duration="800"
-              key={programme.title}
-            >
-              <div className="service-item text-center pt-3">
-                <div className="p-4">
+          {programmes.map((programme, index) => {
+            const Icon = programme.icon;
+            return (
+              <div
+                className="col-lg-3 col-sm-6"
+                data-aos="fade-up"
+                data-aos-delay={index * 150}
+                data-aos-duration="800"
+                key={programme.title}
+              >
+                <div className="service-item text-center pt-3">
+                  <div className="p-4">
+                    <Icon
+                      className="text-primary mb-4"
+                      size={48}
+                      strokeWidth={1.8}
+                      aria-hidden="true"
+                    />
 
-                  <i className={`fa-solid ${programme.icon} fa-3x text-primary mb-4`}></i>
+                    <h5 className="mb-3">
+                      {programme.title}
+                    </h5>
 
-                  <h5 className="mb-3">
-                    {programme.title}
-                  </h5>
+                    <p>{programme.detail}</p>
 
-                  <p>{programme.detail}</p>
-
-                  <span className="text-primary fw-bold">
-                    Learn More →
-                  </span>
-
+                    <span className="text-primary fw-bold">
+                      Learn More →
+                    </span>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
       </div>

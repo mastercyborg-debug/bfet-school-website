@@ -19,7 +19,7 @@
   --light: var(--bfet-light);
 
   /* Text colours */
-  --dark: #30343b;
+  --dark: #27313b;
   --muted: #64748B;
 
   /* Bootstrap colour overrides */
@@ -32,8 +32,8 @@
   --bs-heading-color: var(--bfet-secondary);
 
   /* Font families */
-  --font-heading: "Roboto", sans-serif;
-  --font-body: "Open Sans", sans-serif;
+  --font-heading: "Roboto", "Segoe UI", sans-serif;
+  --font-body: "Open Sans", "Segoe UI", sans-serif;
 
   /* Font sizes */
   --fs-xs: 0.75rem;
@@ -73,6 +73,7 @@ body {
   background-color: var(--bfet-light);
   font-family: var(--font-body);
   font-size: 18px;
+  font-weight: 500;
   line-height: 1.7;
   color: var(--dark);
 }

@@ -1,8 +1,8 @@
 
-import ethan from '../assets/images/staff/ethan-testimonial.jpg';
-import leroy from '../assets/images/staff/leroy-testimonial.jpg';
-import ludvig from '../assets/images/staff/ludvig-testimonial.jpg';
-import payton from '../assets/images/staff/payton-testimonial.jpg';
+import ethan from '../../assets/images/staff/ethan-testimonial.jpg';
+import leroy from '../../assets/images/staff/leroy-testimonial.jpg';
+import ludvig from '../../assets/images/staff/ludvig-testimonial.jpg';
+import payton from '../../assets/images/staff/payton-testimonial.jpg';
 
 const testimonials = [
   {

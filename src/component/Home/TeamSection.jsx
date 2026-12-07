@@ -1,12 +1,12 @@
 
-import carimg1 from '../assets/images/staff/carimg1.webp';
-import carimg2 from '../assets/images/staff/carimg2.webp';
-import carimg3 from '../assets/images/staff/carimg3.webp';
-import carimg4 from '../assets/images/staff/carimg4.webp';
+import carimg1 from '../../assets/images/staff/carimg1.webp';
+import carimg2 from '../../assets/images/staff/carimg2.webp';
+import carimg3 from '../../assets/images/staff/carimg3.webp';
+import carimg4 from '../../assets/images/staff/carimg4.webp';
 
 const teamMembers = [
   {
-    name: 'Staff Name',
+    name: 'The School Director',
     role: 'School Director',
     image: carimg1,
     facebook: '#',
@@ -14,7 +14,7 @@ const teamMembers = [
     instagram: '#'
   },
   {
-    name: 'Staff Name',
+    name: 'Head of Academics',
     role: 'Head of Academics',
     image: carimg2,
     facebook: '#',
@@ -22,7 +22,7 @@ const teamMembers = [
     instagram: '#'
   },
   {
-    name: 'Staff Name',
+    name: 'Senior Teacher',
     role: 'Senior Teacher',
     image: carimg3,
     facebook: '#',
@@ -30,7 +30,7 @@ const teamMembers = [
     instagram: '#'
   },
   {
-    name: 'Staff Name',
+    name: 'Administrator',
     role: 'Administrator',
     image: carimg4,
     facebook: '#',

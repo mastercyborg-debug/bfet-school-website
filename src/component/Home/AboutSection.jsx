@@ -1,5 +1,5 @@
 
-import bfetlogo from "../assets/bfetlogo.png";
+import bfetlogo from "../../assets/bfetlogo.png";
 import { Link } from "react-router-dom";
 
 function AboutSection() {

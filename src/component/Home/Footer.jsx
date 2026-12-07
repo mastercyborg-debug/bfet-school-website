@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import schoolLogo from '../assets/bfetlogo.png';
+import schoolLogo from '../../assets/bfetlogo.png';
 
 function Footer() {
 const currentYear = new Date().getFullYear();

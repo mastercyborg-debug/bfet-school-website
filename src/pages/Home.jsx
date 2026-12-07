@@ -1,14 +1,14 @@
 
 import '../styles/home.css';
 
-import HeroCarousel from '../component/HeroCarousel.jsx';
-import AboutSection from '../component/AboutSection.jsx';
-import ProgrammesSection from '../component/ProgrammesSection.jsx';
-import WhyChooseUs from '../component/WhyChooseUs.jsx';
-import TeamSection from '../component/TeamSection.jsx';
-import Testimonials from '../component/Testimonials.jsx';
-import NewsEvents from '../component/NewsEvents.jsx';
-import ContactSection from '../component/ContactSection.jsx';
+import HeroCarousel from '../component/Home/HeroCarousel.jsx';
+import AboutSection from '../component/Home/AboutSection.jsx';
+import ProgrammesSection from '../component/Home/ProgrammesSection.jsx';
+import WhyChooseUs from '../component/Home/WhyChooseUs.jsx';
+import TeamSection from '../component/Home/TeamSection.jsx';
+import Testimonials from '../component/Home/Testimonials.jsx';
+import NewsEvents from '../component/Home/NewsEvents.jsx';
+import ContactSection from '../component/Home/ContactSection.jsx';
 
 function Home() {
   return (

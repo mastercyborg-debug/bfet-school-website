@@ -8,14 +8,15 @@
   --bfet-secondary: #162e44;
   --bfet-gold: #c78f27;
   --bfet-red: #9f2e1e;
-  --bfet-light: #edf2f5;
+  --bfet-light: #f7f5ef;
   --bfet-dark: #202522;
   --bfet-white: #ffffff;
 
-  /* Background colours */
-  --light: #F7F8FA;
-  --coral: #ff5c7a;
-  --midnight: #060D20;
+  /* Shared aliases for section styles */
+  --primary: var(--bfet-primary);
+  --secondary: var(--bfet-secondary);
+  --gold: var(--bfet-gold);
+  --light: var(--bfet-light);
 
   /* Text colours */
   --dark: #30343b;
@@ -23,7 +24,12 @@
 
   /* Bootstrap colour overrides */
   --bs-primary: #184c2f;
+  --bs-primary-rgb: 24, 76, 47;
   --bs-secondary: #162e44;
+  --bs-secondary-rgb: 22, 46, 68;
+  --bs-link-color: var(--bfet-primary);
+  --bs-link-hover-color: var(--bfet-secondary);
+  --bs-heading-color: var(--bfet-secondary);
 
   /* Font families */
   --font-heading: "Roboto", sans-serif;
@@ -79,7 +85,20 @@ h5,
 h6 {
   font-family: var(--font-heading);
   font-weight: 700;
-  color: var(--dark);
+  color: var(--bfet-secondary);
+}
+
+.btn-primary {
+  --bs-btn-color: var(--bfet-white);
+  --bs-btn-bg: var(--bfet-primary);
+  --bs-btn-border-color: var(--bfet-primary);
+  --bs-btn-hover-color: var(--bfet-white);
+  --bs-btn-hover-bg: var(--bfet-secondary);
+  --bs-btn-hover-border-color: var(--bfet-secondary);
+  --bs-btn-focus-shadow-rgb: 24, 76, 47;
+  --bs-btn-active-color: var(--bfet-white);
+  --bs-btn-active-bg: var(--bfet-secondary);
+  --bs-btn-active-border-color: var(--bfet-secondary);
 }
 
 h1 {

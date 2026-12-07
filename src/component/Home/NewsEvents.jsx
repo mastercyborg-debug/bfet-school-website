@@ -1,9 +1,9 @@
 
 import { Link } from 'react-router-dom';
 
-import carimg1 from '../assets/images/staff/carimg1.webp';
-import carimg2 from '../assets/images/staff/carimg2.webp';
-import carimg3 from '../assets/images/staff/carimg3.webp';
+import carimg1 from '../../assets/images/staff/carimg1.webp';
+import carimg2 from '../../assets/images/staff/carimg2.webp';
+import carimg3 from '../../assets/images/staff/carimg3.webp';
 
 const newsItems = [
   {

@@ -7,9 +7,9 @@ import { lazy, Suspense, useEffect } from 'react';
 import AOS from 'aos';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 
-import TopBar from './component/TopBar.jsx';
-import Navbar from './component/Navbar.jsx';
-import Footer from './component/Footer.jsx';
+import TopBar from './component/Home/TopBar.jsx';
+import Navbar from './component/Home/Navbar.jsx';
+import Footer from './component/Home/Footer.jsx';
 
 import Home from './pages/Home.jsx';
 

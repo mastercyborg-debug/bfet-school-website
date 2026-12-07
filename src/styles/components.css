@@ -1041,3 +1041,1140 @@
     padding: 25px 18px;
   }
 }
+
+/*ACADEMICS HERO*/
+
+.academics-hero {
+  min-height: 380px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.academics-hero-overlay {
+  min-height: 380px;
+  background: linear-gradient(
+    rgba(22, 46, 68, 0.78),
+    rgba(22, 46, 68, 0.78)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.academics-hero-label {
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.academics-hero h1 {
+  color: #fff;
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.academics-hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+@media (max-width: 767px) {
+  .academics-hero,
+  .academics-hero-overlay {
+    min-height: 280px;
+  }
+
+  .academics-hero-label {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .academics-hero p {
+    font-size: 16px;
+  }
+}
+
+/*ACADEMICS OVERVIEW*/
+
+.academic-overview {
+  background: #fff;
+}
+
+.academic-overview-text {
+  color: #596574;
+  font-size: 17px;
+  line-height: 1.9;
+  margin: 20px 0 30px;
+}
+
+.curriculum-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.curriculum-icon {
+  min-width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  background: #edf1ed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-size: 21px;
+}
+
+.curriculum-highlight h3 {
+  color: var(--secondary);
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.curriculum-highlight p {
+  color: #596574;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.certification-panel {
+  background: var(--secondary);
+  padding: 40px;
+  border-radius: 10px;
+  height: 100%;
+}
+
+.certification-label {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.certification-panel > h3 {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 800;
+  margin: 12px 0 30px;
+}
+
+.certification-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 0;
+  border-top: 1px solid rgba(255,255,255,.15);
+}
+
+.certification-icon {
+  min-width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  font-size: 20px;
+}
+
+.certification-content span {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.certification-content h4 {
+  color: #fff;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 5px 0 8px;
+}
+
+.certification-content p {
+  color: #e5e9ed;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .certification-panel {
+    padding: 28px 20px;
+  }
+
+  .certification-panel > h3 {
+    font-size: 24px;
+  }
+
+  .academic-overview-text {
+    font-size: 16px;
+  }
+}
+
+/*creache program*/
+
+.creche-program {
+  background: var(--light);
+}
+
+.creche-description {
+  color: #596574;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+
+.creche-image {
+  min-height: 440px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #184C2F, #162E44);
+}
+
+.creche-image-content {
+  text-align: center;
+  color: #fff;
+}
+
+.creche-image-content i {
+  display: block;
+  color: var(--gold);
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.creche-image-content span {
+  display: block;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.creche-image-content p {
+  color: #e5e9ed;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+.creche-age-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  padding: 12px 18px;
+  background: var(--gold);
+  color: #fff;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.creche-philosophy {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: #fff;
+  border-left: 4px solid var(--gold);
+  margin: 25px 0;
+}
+
+.creche-philosophy > i {
+  color: var(--primary);
+  font-size: 25px;
+  margin-top: 5px;
+}
+
+.creche-philosophy h3 {
+  color: var(--secondary);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.creche-philosophy p {
+  color: #596574;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.creche-subheading {
+  color: var(--secondary);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.creche-activities {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.creche-activities li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 9px 0;
+  color: #596574;
+  font-size: 15px;
+}
+
+.creche-activities li i {
+  color: var(--primary);
+  margin-top: 5px;
+}
+
+.creche-info-card {
+  height: 100%;
+  padding: 28px 22px;
+  text-align: center;
+  background: #fff;
+  border-radius: 8px;
+  border-bottom: 3px solid var(--gold);
+}
+
+.creche-info-card > i {
+  color: var(--primary);
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.creche-info-card h3 {
+  color: var(--secondary);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.creche-info-card p {
+  color: #596574;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .creche-image {
+    min-height: 320px;
+  }
+
+  .creche-image-content span {
+    font-size: 27px;
+  }
+
+  .creche-info-card {
+    padding: 24px 18px;
+  }
+}
+
+/* -- Pre School Programme--*/
+
+.preschool-program {
+  background: #fff;
+}
+
+.preschool-age {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 15px;
+  font-weight: 700;
+  margin: 5px 0 15px;
+}
+
+.preschool-description {
+  color: #596574;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.preschool-goal {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: var(--light);
+  border-left: 4px solid var(--gold);
+}
+
+.preschool-goal > i {
+  color: var(--gold);
+  font-size: 25px;
+  margin-top: 5px;
+}
+
+.preschool-goal h3 {
+  color: var(--secondary);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.preschool-goal p {
+  color: #596574;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.preschool-learning {
+  padding: 30px;
+  background: var(--light);
+  border-radius: 10px;
+}
+
+.preschool-learning > h3 {
+  color: var(--secondary);
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.preschool-learning-intro {
+  color: #596574;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.preschool-learning-item {
+  height: 100%;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  border-bottom: 2px solid var(--gold);
+}
+
+.preschool-learning-item > i {
+  color: var(--primary);
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.preschool-learning-item h4 {
+  color: var(--secondary);
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.preschool-learning-item p {
+  color: #596574;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.preschool-showcase {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 30px;
+  background: var(--secondary);
+  border-radius: 10px;
+}
+
+.preschool-showcase-icon {
+  min-width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,.1);
+  border-radius: 50%;
+  color: var(--gold);
+  font-size: 25px;
+}
+
+.preschool-showcase span {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.preschool-showcase h3 {
+  color: #fff;
+  font-size: 23px;
+  font-weight: 800;
+  margin: 5px 0 8px;
+}
+
+.preschool-showcase p {
+  color: #e5e9ed;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .preschool-learning {
+    padding: 22px 16px;
+  }
+
+  .preschool-showcase {
+    align-items: flex-start;
+    gap: 15px;
+    padding: 24px 18px;
+  }
+
+  .preschool-showcase-icon {
+    min-width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+  .preschool-showcase h3 {
+    font-size: 20px;
+  }
+}
+
+/*primary education section*/
+
+.primary-education {
+  background: var(--light);
+}
+
+.primary-description {
+  color: #596574;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 20px 0 25px;
+}
+
+.primary-year-badge {
+  display: inline-block;
+  padding: 8px 15px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.primary-class-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  background: #fff;
+  border-left: 4px solid var(--gold);
+}
+
+.primary-class-info > i {
+  color: var(--primary);
+  font-size: 25px;
+  margin-top: 5px;
+}
+
+.primary-class-info h3 {
+  color: var(--secondary);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.primary-class-info p {
+  color: #596574;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.primary-subject-panel {
+  height: 100%;
+  padding: 35px;
+  background: var(--secondary);
+  border-radius: 10px;
+}
+
+.primary-subject-panel > span {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.primary-subject-panel h3 {
+  color: #fff;
+  font-size: 27px;
+  font-weight: 800;
+  margin: 10px 0 25px;
+}
+
+.primary-subject-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.primary-subject {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  background: rgba(255,255,255,.08);
+  border-radius: 5px;
+}
+
+.primary-subject span {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.primary-subject p {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.primary-enrichment {
+  padding: 35px;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.primary-enrichment > .text-center h3 {
+  color: var(--secondary);
+  font-size: 27px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.primary-enrichment > .text-center p {
+  color: #596574;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.primary-programme-card {
+  height: 100%;
+  padding: 28px 22px;
+  background: var(--light);
+  border-bottom: 3px solid var(--gold);
+  border-radius: 7px;
+}
+
+.primary-programme-card > i {
+  color: var(--primary);
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.primary-programme-card h4 {
+  color: var(--secondary);
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.primary-programme-card p {
+  color: #596574;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+.primary-character {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 35px;
+  background: var(--secondary);
+  border-radius: 10px;
+}
+
+.primary-character > div:first-child {
+  max-width: 480px;
+}
+
+.primary-character > div:first-child > span {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.primary-character h3 {
+  color: #fff;
+  font-size: 25px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.primary-character p {
+  color: #e5e9ed;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+.primary-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 380px;
+}
+
+.primary-values span {
+  padding: 10px 15px;
+  background: rgba(255,255,255,.1);
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .primary-subject-panel,
+  .primary-enrichment {
+    padding: 25px 18px;
+  }
+
+  .primary-subject-list {
+    grid-template-columns: 1fr;
+  }
+
+  .primary-character {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 20px;
+  }
+
+  .primary-character h3 {
+    font-size: 22px;
+  }
+}
+
+/*College*/
+
+.college-education {
+  background: #fff;
+}
+
+.college-description {
+  color: #596574;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 22px 0;
+}
+
+.college-year-badge {
+  display: inline-block;
+  padding: 9px 15px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.college-exam-pathways {
+  margin-top: 25px;
+}
+
+.college-exam-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid #e5e8eb;
+}
+
+.college-exam-icon {
+  min-width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf1ed;
+  color: var(--primary);
+  border-radius: 7px;
+  font-size: 21px;
+}
+
+.college-exam-item span {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.college-exam-item h3 {
+  color: var(--secondary);
+  font-size: 20px;
+  font-weight: 800;
+  margin: 5px 0;
+}
+
+.college-exam-item p {
+  color: #596574;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.college-pathway-panel {
+  height: 100%;
+  padding: 35px;
+  background: var(--secondary);
+  border-radius: 10px;
+}
+
+.college-pathway-panel > span {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.college-pathway-panel > h3 {
+  color: #fff;
+  font-size: 27px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.college-pathway-panel > p {
+  color: #e5e9ed;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.college-stage {
+  padding: 20px 0;
+  border-top: 1px solid rgba(255,255,255,.15);
+}
+
+.college-stage span {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.college-stage h4 {
+  color: #fff;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 7px 0;
+}
+
+.college-stage p {
+  color: #e5e9ed;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.college-subject-section {
+  padding: 35px;
+  background: var(--light);
+  border-radius: 10px;
+}
+
+.college-subject-section .text-center h3,
+.college-opportunities .text-center h3 {
+  color: var(--secondary);
+  font-size: 27px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.college-subject-section .text-center p,
+.college-opportunities .text-center p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #596574;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.college-subject-card {
+  height: 100%;
+  padding: 28px 24px;
+  background: #fff;
+  border-radius: 8px;
+  border-bottom: 3px solid var(--gold);
+}
+
+.college-subject-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf1ed;
+  color: var(--primary);
+  border-radius: 8px;
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.college-subject-card h4 {
+  color: var(--secondary);
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.college-subject-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.college-subject-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid #edf0f2;
+  color: #596574;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.college-subject-card li:last-child {
+  border-bottom: 0;
+}
+
+.college-subject-card li i {
+  color: var(--primary);
+  margin-top: 4px;
+}
+
+.college-opportunities {
+  padding: 35px;
+  background: #fff;
+  border: 1px solid #e5e8eb;
+  border-radius: 10px;
+}
+
+.college-opportunity-card {
+  height: 100%;
+  padding: 25px;
+  background: var(--light);
+  border-radius: 8px;
+}
+
+.college-opportunity-card > i {
+  color: var(--gold);
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.college-opportunity-card h4 {
+  color: var(--secondary);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.college-opportunity-card p {
+  color: #596574;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .college-pathway-panel,
+  .college-subject-section,
+  .college-opportunities {
+    padding: 25px 18px;
+  }
+
+  .college-pathway-panel > h3 {
+    font-size: 24px;
+  }
+}
+
+/*Learning Approach*/
+
+.learning-approach {
+  background-color: var(--light);
+}
+
+.learning-approach-heading {
+  max-width: 760px;
+  margin: 0 auto 50px;
+}
+
+.learning-approach-heading h2 {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  margin: 12px 0 16px;
+}
+
+.learning-approach-heading p {
+  color: #596574;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.section-label {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.learning-approach-card {
+  background: #fff;
+  padding: 35px 30px;
+  border-radius: 12px;
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.learning-approach-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.09);
+}
+
+.learning-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.learning-number {
+  color: var(--gold);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.learning-card-top i {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(24, 76, 47, 0.09);
+  color: var(--primary);
+  border-radius: 50%;
+  font-size: 23px;
+}
+
+.learning-approach-card h3 {
+  color: var(--secondary);
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.learning-approach-card p {
+  color: #596574;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .learning-approach-heading {
+    margin-bottom: 35px;
+  }
+
+  .learning-approach-card {
+    padding: 28px 24px;
+  }
+}
+
+
+/*Academic Achievement*/
+
+.academic-achievements {
+  background-color: #fff;
+}
+
+.academic-achievements-heading {
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+.academic-achievements-heading h2 {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  margin: 12px 0 16px;
+}
+
+.academic-achievements-heading p {
+  color: #596574;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.achievement-card {
+  background: var(--light);
+  padding: 35px 30px;
+  border-radius: 12px;
+  border: 1px solid rgba(22, 46, 68, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.achievement-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 10px;
+  font-size: 24px;
+  margin-bottom: 22px;
+}
+
+.achievement-status {
+  display: inline-block;
+  color: #946600;
+  background: rgba(199, 143, 39, 0.13);
+  padding: 6px 11px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+  color: var(--secondary);
+  font-size: 21px;
+  margin-bottom: 14px;
+}
+
+.achievement-card p {
+  color: #596574;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .academic-achievements-heading {
+    margin-bottom: 35px;
+  }
+
+  .achievement-card {
+    padding: 28px 24px;
+  }
+}

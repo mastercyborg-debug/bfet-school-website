@@ -42,7 +42,7 @@ function App() {
   }, []);
 
   return (
-    <BrowserRouter>
+   <BrowserRouter basename="/bfet-school-website">
       <ScrollToTop />
       <TopBar />
       <Navbar />

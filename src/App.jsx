@@ -5,7 +5,6 @@ import './styles/components.css';
 
 import { lazy, Suspense, useEffect } from 'react';
 import AOS from 'aos';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import TopBar from './component/Home/TopBar.jsx';
 import Navbar from './component/Home/Navbar.jsx';

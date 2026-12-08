@@ -1,16 +1,17 @@
 
-import { Award, FlaskConical, ShieldCheck, UserRound } from 'lucide-react';
+import { Award, School, ShieldCheck } from 'lucide-react';
+import { ChalkboardTeacher } from '@phosphor-icons/react';
 
 function WhyChooseUs() {
   const features = [
     {
-      icon: UserRound,
+      icon: ChalkboardTeacher,
       title: 'Qualified Teachers',
       description:
         'Our dedicated teachers provide personalised guidance and support, helping learners build confidence and reach their potential.'
     },
     {
-      icon: FlaskConical,
+      icon: School,
       title: 'Modern Learning Facilities',
       description:
         'Our learning facilities encourage practical exploration, creativity and discovery through engaging educational experiences.'
@@ -79,7 +80,7 @@ function WhyChooseUs() {
                     data-aos="zoom-in"
                     data-aos-delay={index * 150 + 200}
                   >
-                    <Icon size={28} strokeWidth={1.8} aria-hidden="true" />
+                    <Icon size={28} aria-hidden="true" />
                   </div>
 
                   <div>

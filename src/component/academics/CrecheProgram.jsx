@@ -1,5 +1,5 @@
 
-import { Baby, Check, Clock3, Heart, MessageCircle, Shapes } from 'lucide-react';
+import { Baby, Check, Clock3, Heart, HeartHandshake, MessageCircle } from 'lucide-react';
 
 function CrecheProgram() {
   const activities = [
@@ -19,7 +19,7 @@ function CrecheProgram() {
           <div className="col-lg-6" data-aos="fade-right">
             <div className="creche-image">
               <div className="creche-image-content">
-                <Shapes size={40} aria-hidden="true" />
+                <Baby size={40} aria-hidden="true" />
                 <span>The Nest</span>
                 <p>A nurturing beginning</p>
               </div>
@@ -94,7 +94,7 @@ function CrecheProgram() {
 
           <div className="col-md-4" data-aos="fade-up" data-aos-delay="200">
             <div className="creche-info-card">
-              <Baby size={28} aria-hidden="true" />
+              <HeartHandshake size={28} aria-hidden="true" />
               <h3>Individual Attention</h3>
               <p>A caring environment focused on each child's needs.</p>
             </div>

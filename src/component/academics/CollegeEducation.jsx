@@ -8,7 +8,7 @@ import {
   Globe,
   GraduationCap,
   TrendingUp,
-  UserRound,
+  UsersRound,
 } from 'lucide-react';
 
 function CollegeEducation() {
@@ -47,7 +47,7 @@ function CollegeEducation() {
 
   const opportunities = [
     {
-      icon: UserRound,
+      icon: UsersRound,
       title: 'Leadership Development',
       description:
         'Programmes that encourage responsibility, confidence and effective leadership.'

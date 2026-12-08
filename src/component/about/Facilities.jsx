@@ -1,14 +1,11 @@
+import { Bot, Bus, Check, Palette } from 'lucide-react';
 import {
-  BookOpen,
-  Bus,
-  Check,
-  FlaskConical,
-  Palette,
-  Presentation,
-  Stethoscope,
-  Trophy,
-  Waves,
-} from 'lucide-react';
+  Books,
+  ChalkboardTeacher,
+  FirstAidKit,
+  SwimmingPool,
+  Volleyball,
+} from '@phosphor-icons/react';
 
 function Facilities() {
   const facilities = [
@@ -18,7 +15,7 @@ function Facilities() {
       description:
         'Technology-supported classrooms equipped with interactive whiteboards to create engaging learning experiences.',
       color: 'facility-green',
-      icon: Presentation
+      icon: ChalkboardTeacher
     },
     {
       number: '02',
@@ -26,7 +23,7 @@ function Facilities() {
       description:
         'A resource-rich learning environment that encourages independent research, reading and discovery.',
       color: 'facility-blue',
-      icon: BookOpen
+      icon: Books
     },
     {
       number: '03',
@@ -34,7 +31,7 @@ function Facilities() {
       description:
         'Practical learning spaces where students explore scientific concepts, technology and innovation.',
       color: 'facility-gold',
-      icon: FlaskConical
+      icon: Bot
     },
     {
       number: '04',
@@ -42,7 +39,7 @@ function Facilities() {
       description:
         'A dedicated space for swimming activities, physical development and recreational learning.',
       color: 'facility-red',
-      icon: Waves
+      icon: SwimmingPool
     },
     {
       number: '05',
@@ -58,7 +55,7 @@ function Facilities() {
       description:
         'An environment that supports physical education, teamwork and sporting activities.',
       color: 'facility-green',
-      icon: Trophy
+      icon: Volleyball
     },
     {
       number: '07',
@@ -66,7 +63,7 @@ function Facilities() {
       description:
         'A dedicated health support facility with an on-site nurse for student wellbeing.',
       color: 'facility-red',
-      icon: Stethoscope
+      icon: FirstAidKit
     },
     {
       number: '08',
@@ -121,7 +118,7 @@ function Facilities() {
                       {facility.number}
                     </span>
 
-                    <Icon size={48} strokeWidth={1.6} aria-hidden="true" />
+                    <Icon size={48} aria-hidden="true" />
                   </div>
 
                   <div className="facility-details">

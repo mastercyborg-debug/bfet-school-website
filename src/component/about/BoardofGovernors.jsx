@@ -1,5 +1,5 @@
 
-import { UserRound } from 'lucide-react';
+import { UsersRound } from 'lucide-react';
 
 function BoardOfGovernors() {
   const governors = [
@@ -65,7 +65,7 @@ function BoardOfGovernors() {
               </div>
 
               <div className="board-member-icon">
-                <UserRound size={24} aria-hidden="true" />
+                <UsersRound size={24} aria-hidden="true" />
               </div>
             </div>
           ))}

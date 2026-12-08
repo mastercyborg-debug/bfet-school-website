@@ -1,5 +1,5 @@
 
-import { Laptop, Lightbulb, UsersRound } from 'lucide-react';
+import { HeartHandshake, Laptop, Lightbulb } from 'lucide-react';
 
 function LearningApproach() {
   const approaches = [
@@ -22,7 +22,7 @@ function LearningApproach() {
       title: 'Character and Personal Development',
       description:
         'Academic growth is supported by values such as integrity, responsibility, resilience, empathy and respect. We encourage learners to become confident and responsible members of society.',
-      icon: UsersRound,
+      icon: HeartHandshake,
     },
   ];
 

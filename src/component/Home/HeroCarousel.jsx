@@ -1,5 +1,5 @@
 
-
+import hero1 from '../../assets/images/hero/hero1.webp';
 import hero2 from '../../assets/images/hero/hero2.webp';
 import hero3 from '../../assets/images/hero/hero3.webp';
 function HeroCarousel() {
@@ -16,14 +16,15 @@ function HeroCarousel() {
 
         <div className="carousel-item active">
           <div className="hero-slide">
-            <img src="/images/hero1.webp"
-             alt="School environment"
-            fetchPriority="high" 
-            loading='eager'
-            decoding='async'
-            width="1920"
-            height="800"
-            />
+            <img
+  src={hero1}
+  alt="School environment"
+  fetchPriority="high"
+  loading="eager"
+  decoding="async"
+  width="1920"
+  height="800"
+/>
 
             <div className="hero-overlay">
               <div className="container">

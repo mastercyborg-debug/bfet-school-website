@@ -6,7 +6,7 @@ import './styles/components.css';
 import { lazy, Suspense, useEffect } from 'react';
 import AOS from 'aos';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
-
+import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import TopBar from './component/Home/TopBar.jsx';
 import Navbar from './component/Home/Navbar.jsx';
 import Footer from './component/Home/Footer.jsx';
@@ -42,7 +42,7 @@ function App() {
   }, []);
 
   return (
-   <BrowserRouter basename="/bfet-school-website">
+   <HashRouter>
       <ScrollToTop />
       <TopBar />
       <Navbar />
@@ -59,7 +59,7 @@ function App() {
       </Suspense>
 
       <Footer />
-    </BrowserRouter>
+   </HashRouter>
   );
 }
 

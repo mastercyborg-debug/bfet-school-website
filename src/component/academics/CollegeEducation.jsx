@@ -45,6 +45,17 @@ function CollegeEducation() {
     }
   ];
 
+  const coreSubjects = [
+    'Mathematics',
+    'English Language & Literature',
+    'Physics, Chemistry & Biology',
+    'Social Studies & Civic Education',
+    'French',
+    'Computer Science',
+    'Business Studies / Economics',
+    'Visual Arts & Music'
+  ];
+
   const opportunities = [
     {
       icon: UsersRound,
@@ -103,7 +114,7 @@ function CollegeEducation() {
                 <div>
                   <span>INTERNATIONAL EXAMINATION</span>
                   <h3>Pearson IGCSE</h3>
-                  <p>International examination pathway.</p>
+                  <p>International Examination Track for Year 10–11.</p>
                 </div>
               </div>
 
@@ -115,7 +126,7 @@ function CollegeEducation() {
                   <span>WEST AFRICAN EXAMINATION</span>
                   <h3>WASSCE</h3>
                   <p>
-                    West African Senior School Certificate Examination.
+                    West African Senior School Certificate Examination track for Year 12.
                   </p>
                 </div>
               </div>
@@ -146,6 +157,15 @@ function CollegeEducation() {
             </div>
           </div>
 
+        </div>
+
+        <div className="overview-highlight mb-5" data-aos="fade-up">
+          <h3>College Core Subjects</h3>
+          <div className="row g-2 mt-2">
+            {coreSubjects.map((subject) => (
+              <div className="col-md-6" key={subject}><p className="mb-1 text-white">• {subject}</p></div>
+            ))}
+          </div>
         </div>
 
         {/* Subject pathways */}

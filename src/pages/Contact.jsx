@@ -1,13 +1,13 @@
-import { Clock3, MapPin, Phone, Send } from 'lucide-react';
+import { Clock3, Mail, MapPin, Phone, Send } from 'lucide-react';
 
 function Contact() {
   function handleSubmit(event) {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
     const message = encodeURIComponent(
-      `Hello BFET Schools,\n\nName: ${form.get('name')}\nEmail: ${form.get('email')}\nSubject: ${form.get('subject')}\n\n${form.get('message')}`,
+      `Hello BFET Schools, I would like to make an enquiry about admissions.\n\nName: ${form.get('name')}\nEmail: ${form.get('email')}\nSubject: ${form.get('subject')}\n\n${form.get('message')}`, 
     );
-    window.open(`https://wa.me/234808488729?text=${message}`, '_blank', 'noopener,noreferrer');
+    window.open(`https://wa.me/2348133195229?text=${message}`, '_blank', 'noopener,noreferrer');
   }
 
   return (
@@ -30,19 +30,23 @@ function Contact() {
 
             <div className="contact-info-item d-flex mb-4">
               <MapPin className="contact-icon" aria-hidden="true" />
-              <div><h3 className="h6">Address</h3><p className="mb-0">18, Ero Family Street, Aboru, Iyana Ipaja, Lagos.</p></div>
+              <div><h3 className="h6">Addresses</h3><p className="mb-1">Primary: 14-16 Olusegun Anjorin Street, Hiltop Estate, Iyana-Ipaja.</p><p className="mb-0">College: 18 Ero Family Street, Aboru, Iyana-Ipaja.</p></div>
             </div>
             <div className="contact-info-item d-flex mb-4">
               <Phone className="contact-icon" aria-hidden="true" />
-              <div><h3 className="h6">Phone</h3><a href="tel:+234808488729">+234 808488729</a></div>
+              <div><h3 className="h6">Phone</h3><a href="tel:+2348133195229">+234 8133195229</a><br /><a href="tel:+2348026653525">+234 8026653525</a><br /><a href="tel:+2348053452292">+234 8053452292</a></div>
             </div>
             <div className="contact-info-item d-flex mb-4">
               <Clock3 className="contact-icon" aria-hidden="true" />
-              <div><h3 className="h6">Hours</h3><p className="mb-0">Monday - Friday: 6:30 AM - 6:30 PM</p></div>
+              <div><h3 className="h6">Hours</h3><p className="mb-0">Monday - Friday: 8:00 AM - 5:00 PM</p></div>
+            </div>
+            <div className="contact-info-item d-flex mb-4">
+              <Mail className="contact-icon" aria-hidden="true" />
+              <div><h3 className="h6">Email</h3><a href="mailto:bfetschools@gmail.com">bfetschools@gmail.com</a></div>
             </div>
             <div className="contact-info-item d-flex">
               <Phone className="contact-icon" aria-hidden="true" />
-              <div><h3 className="h6">WhatsApp</h3><a href="https://wa.me/234808488729" target="_blank" rel="noreferrer">Chat with BFET Schools</a></div>
+              <div><h3 className="h6">WhatsApp</h3><a href="https://wa.me/2348133195229?text=Hello%20BFET%20Schools%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20admissions." target="_blank" rel="noreferrer">Chat with BFET Schools</a></div>
             </div>
           </div>
 

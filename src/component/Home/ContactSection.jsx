@@ -6,9 +6,9 @@ function ContactSection() {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
     const message = encodeURIComponent(
-      `Hello BFET Schools,\n\nName: ${form.get('name')}\nEmail: ${form.get('email')}\nSubject: ${form.get('subject')}\n\n${form.get('message')}`,
+      `Hello BFET Schools, I would like to make an enquiry about admissions.\n\nName: ${form.get('name')}\nEmail: ${form.get('email')}\nSubject: ${form.get('subject')}\n\n${form.get('message')}`,
     );
-    window.open(`https://wa.me/234808488729?text=${message}`, '_blank', 'noopener,noreferrer');
+    window.open(`https://wa.me/2348133195229?text=${message}`, '_blank', 'noopener,noreferrer');
   }
 
   return (
@@ -56,8 +56,9 @@ function ContactSection() {
                 <div>
                   <h6>Our Address</h6>
                   <p>
-                    18, Ero Family Street, Aboru,
-                    Iyana Ipaja, Lagos, Nigeria.
+                    Primary: 14-16 Olusegun Anjorin Street,
+                    Hiltop Estate, Iyana-Ipaja, Lagos.<br />
+                    College: 18 Ero Family Street, Aboru, Iyana-Ipaja.
                   </p>
                 </div>
               </div>
@@ -69,9 +70,11 @@ function ContactSection() {
                 <div>
                   <h6>Phone Number</h6>
                   <p>
-                    <a href="tel:+234808488729">
-                      +234 808488729
-                    </a>
+                    <a href="tel:+2348133195229">+234 8133195229</a>
+                    <br />
+                    <a href="tel:+2348026653525">+234 8026653525</a>
+                    <br />
+                    <a href="tel:+2348053452292">+234 8053452292</a>
                   </p>
                 </div>
               </div>
@@ -82,7 +85,7 @@ function ContactSection() {
                 </div>
                 <div>
                   <h6>Opening Hours</h6>
-                  <p>Monday – Friday: 6:30 AM – 6:30 PM</p>
+                  <p>Monday – Friday: 8:00 AM – 5:00 PM</p>
                 </div>
               </div>
 
@@ -92,7 +95,7 @@ function ContactSection() {
                 </div>
                 <div>
                   <h6>Email Address</h6>
-                  <p>Official school email to be added</p>
+                  <p><a href="mailto:bfetschools@gmail.com">bfetschools@gmail.com</a></p>
                 </div>
               </div>
 
@@ -106,7 +109,7 @@ function ContactSection() {
             >
               <iframe
                 title="BFET Schools Location"
-                src="https://www.google.com/maps?q=18%20Ero%20Family%20Street%2C%20Aboru%2C%20Iyana%20Ipaja%2C%20Lagos&output=embed"
+                src="https://www.google.com/maps?q=14-16%20Olusegun%20Anjorin%20Street%2C%20Hiltop%20Estate%2C%20Iyana-Ipaja%2C%20Lagos&output=embed"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 allowFullScreen

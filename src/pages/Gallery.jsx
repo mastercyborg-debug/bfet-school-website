@@ -14,6 +14,13 @@ const galleryImages = [
   { src: carimg1, alt: 'Members of the BFET Schools community' },
 ];
 
+const lifeAtBfet = {
+  sports: ['Football', 'Basketball', 'Athletics (track & field)', 'Table Tennis', 'Volleyball'],
+  clubs: ['Debate Club', 'Literary Club', 'Press Club', 'Coding Club', 'Chess Club'],
+  arts: ['Choir', 'Dance troupe', 'Drama club', 'Visual Arts'],
+  global: ['Exchange programs with partner schools in the UK and Canada', 'International competitions and conferences', 'Cultural exchange visits'],
+};
+
 function Gallery() {
   return (
     <main>
@@ -28,7 +35,7 @@ function Gallery() {
       </section>
 
       <section className="container py-5">
-        <div className="row g-4">
+        <div className="row g-4 mb-5">
           {galleryImages.map((image) => (
             <div className="col-lg-4 col-md-6" key={image.src}>
               <figure className="mb-0 overflow-hidden border rounded" data-aos="fade-up">
@@ -36,6 +43,13 @@ function Gallery() {
               </figure>
             </div>
           ))}
+        </div>
+
+        <div className="row g-4">
+          <div className="col-lg-3 col-md-6"><article className="service-item p-4 h-100"><h2 className="h5">Sports Programs</h2><ul className="mb-0 ps-3">{lifeAtBfet.sports.map((item) => <li key={item}>{item}</li>)}</ul></article></div>
+          <div className="col-lg-3 col-md-6"><article className="service-item p-4 h-100"><h2 className="h5">Clubs & Societies</h2><ul className="mb-0 ps-3">{lifeAtBfet.clubs.map((item) => <li key={item}>{item}</li>)}</ul></article></div>
+          <div className="col-lg-3 col-md-6"><article className="service-item p-4 h-100"><h2 className="h5">Arts & Culture</h2><ul className="mb-0 ps-3">{lifeAtBfet.arts.map((item) => <li key={item}>{item}</li>)}</ul></article></div>
+          <div className="col-lg-3 col-md-6"><article className="service-item p-4 h-100"><h2 className="h5">Global Opportunities</h2><p className="text-muted small mb-2">In view</p><ul className="mb-0 ps-3">{lifeAtBfet.global.map((item) => <li key={item}>{item}</li>)}</ul></article></div>
         </div>
       </section>
     </main>

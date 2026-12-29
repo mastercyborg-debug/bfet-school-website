@@ -7,8 +7,8 @@ function AcademicAchievements() {
       icon: Award,
       title: 'Lagos State Placement Test',
       description:
-        'BFET reports a 100% pass rate in the Lagos State Placement Test. The examination year and student cohort should be confirmed before publication.',
-      status: 'Reported result',
+        'BFET reports a 100% pass rate in the Lagos State Placement Test.',
+      status: 'Outstanding result',
     },
     {
       icon: GraduationCap,

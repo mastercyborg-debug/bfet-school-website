@@ -65,11 +65,10 @@ function PreschoolProgram() {
             </span>
 
             <p className="preschool-description">
-              Our Pre-School programme creates a joyful first
-              school experience through play-based learning.
-              Children develop foundational skills in literacy,
-              numeracy and social-emotional development in an
-              engaging and supportive environment.
+              Our Pre-School programme uses play-based learning to build
+              foundational skills in literacy, numeracy and social-emotional
+              development. The goal is to create a joyful first school
+              experience that fosters a lifelong love of learning.
             </p>
 
             <div className="preschool-goal">
@@ -77,8 +76,8 @@ function PreschoolProgram() {
               <div>
                 <h3>Our Goal</h3>
                 <p>
-                  To nurture curiosity, confidence and a lifelong
-                  love of learning from the earliest years.
+                  To create a joyful first school experience that
+                  fosters a lifelong love of learning.
                 </p>
               </div>
             </div>

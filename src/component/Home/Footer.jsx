@@ -38,17 +38,17 @@ return (
 
           <p className="footer-contact">
             <MapPin size={16} aria-hidden="true" />
-            <span>18, Ero Family Street, Aboru, Iyana Ipaja, Lagos.</span>
+            <span>Primary: 14-16 Olusegun Anjorin Street, Hiltop Estate, Iyana-Ipaja.</span><br /><span>College: 18 Ero Family Street, Aboru, Iyana-Ipaja.</span>
           </p>
 
           <p className="footer-contact">
             <Phone size={16} aria-hidden="true" />
-            <a href="tel:+234808488729">+234 808488729</a>
+            <a href="tel:+2348133195229">+234 8133195229</a><br /><a href="tel:+2348026653525">+234 8026653525</a><br /><a href="tel:+2348053452292">+234 8053452292</a>
           </p>
 
           <p className="footer-contact">
             <Clock3 size={16} aria-hidden="true" />
-            <span>Mon – Fri: 6:30 AM – 6:30 PM</span>
+            <span>Mon – Fri: 8:00 AM – 5:00 PM</span>
           </p>
         </div>
 
@@ -94,8 +94,12 @@ return (
           <h4 className="footer-heading mb-4">Stay Connected</h4>
 
           <p className="footer-description">
-            Stay informed about school news, announcements
-            and upcoming activities.
+            Stay informed about school news and activities.
+          </p>
+          <a className="footer-link" href="mailto:bfetschools@gmail.com">bfetschools@gmail.com</a>
+          <a className="footer-link" href="https://www.facebook.com/bfethomezomeschool" target="_blank" rel="noreferrer">Facebook: @bfethomezomeschool</a>
+          <p className="footer-description mt-3 mb-0">
+            Accredited by NERDC, Pearson Edexcel International School and the Lagos State Ministry of Education.
           </p>
         </div>
 

@@ -24,7 +24,7 @@ function CrecheProgram() {
                 <p>A nurturing beginning</p>
               </div>
               <span className="creche-age-badge">
-                6 months – 18 months
+                6 months – 1 year 6 months
               </span>
             </div>
           </div>
@@ -40,10 +40,9 @@ function CrecheProgram() {
             </h2>
 
             <p className="creche-description">
-              A warm, nurturing environment designed for our
-              youngest learners. Our early childhood programme
-              focuses on individual attention, gentle exploration
-              and creating a safe, supportive space for every child.
+              A warm, nurturing environment for our youngest learners.
+              Our certified early childhood specialists provide individualized
+              attention in a safe, loving space.
             </p>
 
             <div className="creche-philosophy">

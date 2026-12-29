@@ -4,14 +4,14 @@ import { Award, BookOpen, GraduationCap, Globe } from 'lucide-react';
 function AcademicOverview() {
   const certifications = [
     {
-      level: 'Grades 9–10',
+      level: 'Year 10–11',
       name: 'Pearson IGCSE',
       description:
         'International examination pathway for students following the relevant secondary programme.',
       icon: GraduationCap
     },
     {
-      level: 'Grades 11–12',
+      level: 'Year 12',
       name: 'WASSCE',
       description:
         'West African Senior School Certificate Examination pathway for senior secondary students.',

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import schoolLogo from '../../assets/bfetlogo.png';
+import schoolLogo from '../../assets/bfetlogo.optimized.png';
 import { ChevronRight, Clock3, MapPin, Phone } from 'lucide-react';
 
 function Footer() {

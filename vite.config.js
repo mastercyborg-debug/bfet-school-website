@@ -9,4 +9,25 @@ export default defineConfig({
   },
   plugins: [react()],
   base: "/bfet-school-website/",
+  build: {
+    assetsInlineLimit: 0,
+    rolldownOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules/react/') || id.includes('node_modules/react-dom/') || id.includes('node_modules/react-router-dom/')) {
+            return 'react-vendor';
+          }
+          if (id.includes('node_modules/bootstrap/')) {
+            return 'bootstrap-vendor';
+          }
+          if (id.includes('node_modules/aos/')) {
+            return 'animation-vendor';
+          }
+          if (id.includes('node_modules/lucide-react/') || id.includes('node_modules/@phosphor-icons/')) {
+            return 'icons';
+          }
+        },
+      },
+    },
+  },
 })

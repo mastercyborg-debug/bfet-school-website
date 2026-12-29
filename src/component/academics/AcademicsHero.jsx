@@ -1,5 +1,5 @@
 
-import hero2 from '../../assets/images/hero/hero2.webp';
+import hero2 from '../../assets/images/hero/hero2.optimized.webp';
 
 function AcademicsHero() {
   return (

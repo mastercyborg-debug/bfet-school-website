@@ -1,7 +1,7 @@
 
-import hero1 from '../../assets/images/hero/hero1.webp';
-import hero2 from '../../assets/images/hero/hero2.webp';
-import hero3 from '../../assets/images/hero/hero3.webp';
+import hero1 from '../../assets/images/hero/hero1.optimized.webp';
+import hero2 from '../../assets/images/hero/hero2.optimized.webp';
+import hero3 from '../../assets/images/hero/hero3.optimized.webp';
 function HeroCarousel() {
   return (
     <div

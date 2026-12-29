@@ -2,9 +2,9 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, CalendarDays } from 'lucide-react';
 
-import carimg1 from '../../assets/images/staff/carimg1.webp';
-import carimg2 from '../../assets/images/staff/carimg2.webp';
-import carimg3 from '../../assets/images/staff/carimg3.webp';
+import carimg1 from '../../assets/images/staff/carimg1.optimized.webp';
+import carimg2 from '../../assets/images/staff/carimg2.optimized.webp';
+import carimg3 from '../../assets/images/staff/carimg3.optimized.webp';
 
 const newsItems = [
   {

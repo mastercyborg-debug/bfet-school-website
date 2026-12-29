@@ -1,9 +1,9 @@
-import hero1 from '../assets/images/hero/hero1.webp';
-import hero2 from '../assets/images/hero/hero2.webp';
-import hero3 from '../assets/images/hero/hero3.webp';
-import hero4 from '../assets/images/hero/hero4.webp';
-import hero5 from '../assets/images/hero/hero5.webp';
-import carimg1 from '../assets/images/staff/carimg1.webp';
+import hero1 from '../assets/images/hero/hero1.optimized.webp';
+import hero2 from '../assets/images/hero/hero2.optimized.webp';
+import hero3 from '../assets/images/hero/hero3.optimized.webp';
+import hero4 from '../assets/images/hero/hero4.optimized.webp';
+import hero5 from '../assets/images/hero/hero5.optimized.webp';
+import carimg1 from '../assets/images/staff/carimg1.optimized.webp';
 
 const galleryImages = [
   { src: hero1, alt: 'BFET Schools learning environment' },

@@ -1,5 +1,5 @@
 
-import bfetlogo from "../../assets/bfetlogo.png";
+import bfetlogo from "../../assets/bfetlogo.optimized.png";
 import { Link } from "react-router-dom";
 import { ArrowRight } from 'lucide-react';
 

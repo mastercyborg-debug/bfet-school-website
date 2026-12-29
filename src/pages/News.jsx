@@ -1,7 +1,7 @@
 import { CalendarDays } from 'lucide-react';
-import carimg1 from '../assets/images/staff/carimg1.webp';
-import carimg2 from '../assets/images/staff/carimg2.webp';
-import carimg3 from '../assets/images/staff/carimg3.webp';
+import carimg1 from '../assets/images/staff/carimg1.optimized.webp';
+import carimg2 from '../assets/images/staff/carimg2.optimized.webp';
+import carimg3 from '../assets/images/staff/carimg3.optimized.webp';
 
 const newsItems = [
   { image: carimg1, category: 'School News', title: 'Creating a Better Learning Experience', text: 'BFET Schools continues to strengthen its learning environment, teaching resources and community support.' },

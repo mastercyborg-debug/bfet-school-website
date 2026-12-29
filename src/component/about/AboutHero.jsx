@@ -1,5 +1,5 @@
 
-import heroImage from '../../assets/images/hero/hero1.webp';
+import heroImage from '../../assets/images/hero/hero1.optimized.webp';
 
 function AboutHero() {
   return (

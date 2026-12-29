@@ -28,11 +28,10 @@ function PrincipalsDesk() {
             </div>
 
             <p className="principal-message">
-              With over 25 years of experience in educational leadership,
-              Dr. Mrs. Ngozi Eze combines academic rigour with character
-              formation. She believes that every learner has a unique
-              purpose and works alongside the faculty to help each child
-              discover and develop their potential.
+              Our leadership combines academic rigour with character formation.
+              We believe that every learner has a unique purpose and works
+              alongside the faculty to help each child discover and develop
+              their potential.
             </p>
 
             <p className="principal-message">
@@ -43,12 +42,10 @@ function PrincipalsDesk() {
             </p>
 
             <div className="principal-profile">
-              <h3>Dr. Mrs. Ngozi Eze, PhD</h3>
-              <span>Principal, BFET Schools</span>
+              <h3>Principal</h3>
+              <span>BFET Schools</span>
               <p>
-                PhD in Educational Leadership
-                <br />
-                Harvard-certified in School Management
+                Academic and character development
               </p>
             </div>
           </div>

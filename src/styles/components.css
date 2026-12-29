@@ -10,8 +10,8 @@
 
 .service-item:hover {
   background: var(--bfet-white);
-  transform: translateY(-8px);
-  box-shadow: var(--bfet-shadow);
+  transform: none;
+  box-shadow: none;
 }
 
 .service-item svg {
@@ -31,19 +31,19 @@
 }
 
 .team-item:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--bfet-shadow);
+  transform: none;
+  box-shadow: none;
 }
 
 .team-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s ease;
+  transition: none;
 }
 
 .team-item:hover .team-image img {
-  transform: scale(1.05);
+  transform: none;
 }
 
 /* Contact section */

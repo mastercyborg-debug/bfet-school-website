@@ -1,9 +1,9 @@
 function SchoolOverview() {
   const statistics = [
-    { number: '98%', label: 'IGCSE Pass Rate' },
-    { number: '30+', label: 'Clubs & Societies' },
-    { number: '5,000+', label: 'Alumni Worldwide' },
-    { number: '1:12', label: 'Teacher-Student Ratio' },
+    { number: '4', label: 'Learning Stages' },
+    { number: 'IGCSE', label: 'International Pathway' },
+    { number: 'WASSCE', label: 'West African Pathway' },
+    { number: '100%', label: 'Placement Test Pass Report' },
   ];
 
   return (
@@ -33,8 +33,8 @@ function SchoolOverview() {
             </p>
 
             <p>
-              With a teacher-student ratio of 1:12, we place individual
-              attention at the centre of our educational approach.
+              Our Crèche, Pre-School, Primary and College programmes provide
+              structured learning pathways for each stage of development.
             </p>
           </div>
 

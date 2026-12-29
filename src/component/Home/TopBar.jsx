@@ -21,9 +21,6 @@
                     <small>+234 8133195229</small>
                 </div>
                 <div className="h-100 d-inline-flex align-items-center mx-n2">
-                    <a className="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href="https://www.facebook.com/bfethomezomeschool" target="_blank" rel="noreferrer" aria-label="Facebook">
-                      <FacebookLogo size={16} weight="fill" aria-hidden="true" />
-                    </a>
                     <a className="btn btn-square btn-link rounded-0" href="https://www.facebook.com/bfethomezomeschool" target="_blank" rel="noreferrer" aria-label="Facebook">
                       <FacebookLogo size={16} weight="fill" aria-hidden="true" />
                     </a>

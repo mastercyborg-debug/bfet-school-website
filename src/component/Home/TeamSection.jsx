@@ -6,23 +6,23 @@ import carimg4 from '../../assets/images/staff/carimg4.optimized.webp';
 
 const teamMembers = [
   {
-    name: 'The School Director',
-    role: 'School Director',
+    name: 'School Leadership',
+    role: 'School Leadership',
     image: carimg1
   },
   {
-    name: 'Head of Academics',
-    role: 'Head of Academics',
+    name: 'Academic Leadership',
+    role: 'Academic Leadership',
     image: carimg2
   },
   {
-    name: 'Senior Teacher',
-    role: 'Senior Teacher',
+    name: 'Teaching Faculty',
+    role: 'Teaching Faculty',
     image: carimg3
   },
   {
-    name: 'Administrator',
-    role: 'Administrator',
+    name: 'School Administration',
+    role: 'School Administration',
     image: carimg4
   }
 ];

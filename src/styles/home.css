@@ -97,6 +97,28 @@
   #schoolCarousel .carousel-item {
     height: 420px;
   }
+
+  .hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(22, 46, 68, 0.92) 0%,
+      rgba(22, 46, 68, 0.68) 70%,
+      rgba(22, 46, 68, 0.28) 100%
+    );
+  }
+
+  .hero-overlay h1 {
+    max-width: 300px;
+    font-size: 2.25rem;
+  }
+
+  .hero-overlay p {
+    max-width: 310px;
+  }
+
+  .hero-slide > img {
+    object-position: 62% center;
+  }
 }
 
 /* =========================
@@ -216,7 +238,8 @@
   display: flex;
   align-items: center;
   white-space: nowrap;
-  font-size: 1.4rem;
+  font-size: 1.25rem;
+  letter-spacing: 0;
   color: var(--bfet-primary);
 }
 
@@ -231,25 +254,9 @@
   background-color: var(--bfet-gold);
   color: var(--bfet-dark);
   border: 1px solid var(--bfet-gold);
+  border-radius: 4px;
   font-weight: 600;
-
-  animation: applyPulse 2.5s ease-in-out infinite;
-  transform-origin: center;
-  transition:
-    background-color 0.3s ease;
-}
-
-/* Pulse animation */
-@keyframes applyPulse {
-  0%, 100% {
-   transform: scale(1);
-   box-shadow: 0 0 0 0 rgba(199, 143, 39, 0.3);
-  }
-
-  50% {
-    transform: scale(1.04);
-   box-shadow: 0 0 15px 5px rgba(199, 143, 39, 0.3);
-  }
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 /* Hover effect */
@@ -257,8 +264,6 @@
   background-color: var(--bfet-primary);
   border-color: var(--bfet-primary);
   color: var(--bfet-white);
-  animation-play-state: paused;
-  transform: scale(1.04);
 }
 /*
 @media (prefers-reduced-motion: reduce) {
@@ -269,14 +274,23 @@
 }
 */
 
-
-
 /* =========================
    Mobile Navbar
 ========================= */
 @media (max-width: 991.98px) {
   .navbar {
     flex-wrap: wrap;
+    min-height: 72px;
+  }
+
+  .navbar-collapse.show {
+    max-height: calc(100vh - 72px);
+    overflow-y: auto;
+    background: var(--bfet-white);
+  }
+
+  .navbar-collapse.show .navbar-nav {
+    border-top: 1px solid #e5e9e7;
   }
 
   .navbar-brand {
@@ -299,46 +313,15 @@
 
 /* Image zoom animation */
 /* Continuous Hero Image Zoom */
-/* Odd slides: zoom in */
-.carousel-item:nth-child(odd).active .hero-slide img {
-  animation: zoomIn 8s linear forwards;
+/* Keep hero imagery steady so it remains legible and performant. */
+.carousel-item.active .hero-slide img {
+  animation: none;
 }
-
-/* Even slides: zoom out */
-.carousel-item:nth-child(even).active .hero-slide img {
-  animation: zoomOut 8s linear forwards;
-}
-
-@keyframes zoomIn {
-  from {
-    transform: scale(1);
-  }
-  to {
-    transform: scale(1.2);
-  }
-}
-
-@keyframes zoomOut {
-  from {
-    transform: scale(1.2);
-  }
-  to {
-    transform: scale(1);
-  }
-}
-/* Heading animation */
-.carousel-item.active .hero-overlay h1 {
-  animation: heroTextIn 0.9s ease-out 0.2s both;
-}
-
-/* Description animation */
-.carousel-item.active .hero-overlay p {
-  animation: heroTextIn 0.9s ease-out 0.5s both;
-}
-
-/* Button animation */
+/* Heading and CTA remain static for immediate readability. */
+.carousel-item.active .hero-overlay h1,
+.carousel-item.active .hero-overlay p,
 .carousel-item.active .hero-overlay .btn {
-  animation: heroTextIn 0.9s ease-out 0.8s both;
+  animation: none;
 }
 
 @keyframes heroTextIn {
@@ -419,7 +402,7 @@
 }
 
 .about-content p {
-  color:rgb(23, 32, 42);
+  color: rgb(23, 32, 42);
   line-height: 1.8;
   font-size: 18px;
 }
@@ -520,8 +503,11 @@
 }
 
 #programmes .service-item {
-  border-top: 4px solid var(--bfet-primary);
-  box-shadow: 0 8px 24px rgba(22, 46, 68, 0.06);
+  border: 0;
+  border-top: 3px solid var(--bfet-primary);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 #programmes .row > div:nth-child(4n + 2) .service-item {
@@ -580,18 +566,16 @@
 .feature-card {
   height: 100%;
   background-color: #fff;
-  border: 1px solid rgba(199, 143, 39, 0.3);
-  border-radius: 8px;
+  border: 0;
+  border-bottom: 3px solid rgba(199, 143, 39, 0.55);
+  border-radius: 0;
   padding: 30px;
-  box-shadow: 0 10px 28px rgba(10, 37, 24, 0.16);
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
+  box-shadow: none;
+  transition: border-color 0.2s ease;
 }
 
 .feature-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border-bottom-color: var(--bfet-primary);
 }
 
 /* Feature Icons */
@@ -854,6 +838,7 @@
     overflow: hidden;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
+    line-clamp: 2;
   }
 }
 
@@ -864,17 +849,14 @@
 
 .team-item {
   background-color: #fff;
-  border-radius: 8px;
-  border-bottom: 4px solid var(--bfet-gold);
+  border-radius: 0;
+  border-bottom: 3px solid var(--bfet-gold);
   overflow: hidden;
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
+  transition: border-color 0.2s ease;
 }
 
 .team-item:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border-bottom-color: var(--bfet-primary);
 }
 
 /* Staff Image */
@@ -889,11 +871,11 @@
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.5s ease;
+  transition: none;
 }
 
 .team-item:hover .team-image img {
-  transform: scale(1.06);
+  transform: none;
 }
 
 /* Social Media */
@@ -952,7 +934,7 @@
 
 /* CONTACT SECTION */
 #contact {
-  background: linear-gradient(180deg, #fff 0%, #f7f5ef 100%);
+  background: var(--bfet-white);
 }
 
 .contact-heading {
@@ -1114,8 +1096,8 @@
 
   .about-section .row.align-items-center,
   #contact .row.g-5 {
-    margin-left: -12px;
-    margin-right: -12px;
+    margin-left: 0;
+    margin-right: 0;
   }
 }
 

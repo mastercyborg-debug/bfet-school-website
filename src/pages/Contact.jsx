@@ -1,4 +1,5 @@
 import { Clock3, Mail, MapPin, Phone, Send } from 'lucide-react';
+import heroImage from '../assets/images/hero/hero1.optimized.webp';
 
 function Contact() {
   function handleSubmit(event) {
@@ -12,7 +13,7 @@ function Contact() {
 
   return (
     <main>
-      <section className="about-hero" style={{ backgroundImage: "url('/images/hero1.webp')" }}>
+      <section className="about-hero" style={{ backgroundImage: `url(${heroImage})` }}>
         <div className="about-hero-overlay">
           <div className="container text-center">
             <span className="about-hero-label">GET IN TOUCH</span>

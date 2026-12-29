@@ -26,6 +26,19 @@ function ScrollToTop() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
+
+    const routeTitles = {
+      '/': 'BFET Schools | Holistic Education in Lagos',
+      '/about': 'About BFET Schools',
+      '/academics': 'Academics | BFET Schools',
+      '/admissions': 'Admissions | BFET Schools',
+      '/news': 'News & Events | BFET Schools',
+      '/contact': 'Contact BFET Schools',
+      '/staff': 'Our Staff | BFET Schools',
+      '/gallery': 'School Gallery | BFET Schools',
+    };
+
+    document.title = routeTitles[pathname] || 'Page Not Found | BFET Schools';
   }, [pathname]);
 
   return null;
@@ -43,13 +56,25 @@ function App() {
     });
   }, []);
 
+
   return (
    <HashRouter>
       <ScrollToTop />
+      <a
+        className="skip-link"
+        href="#main-content"
+        onClick={(event) => {
+          event.preventDefault();
+          document.getElementById('main-content')?.focus();
+        }}
+      >
+        Skip to main content
+      </a>
       <TopBar />
       <Navbar />
 
       <Suspense fallback={<div className="container py-5" role="status">Loading page...</div>}>
+        <div id="main-content" tabIndex="-1">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
@@ -61,6 +86,7 @@ function App() {
           <Route path="/gallery" element={<Gallery />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
+        </div>
       </Suspense>
 
       <Footer />

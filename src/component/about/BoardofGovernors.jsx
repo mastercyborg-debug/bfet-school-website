@@ -4,29 +4,19 @@ import { UsersRound } from 'lucide-react';
 function BoardOfGovernors() {
   const governors = [
     {
-      name: 'Chief Mrs. Folake Adebayo',
-      position: 'Chairperson',
-      background: 'Former Commissioner for Education, Lagos State'
+      name: 'Strategic Governance',
+      position: 'Board Responsibility',
+      background: 'Provides direction for the school’s long-term vision and educational standards.'
     },
     {
-      name: 'Prof. James O. Akinwale',
-      position: 'Board Member',
-      background: 'Dean, Faculty of Education, University of Lagos'
+      name: 'Academic Oversight',
+      position: 'Board Responsibility',
+      background: 'Supports quality teaching, learning programmes and continuous improvement.'
     },
     {
-      name: 'Mr. Michael Eze',
-      position: 'Board Member',
-      background: 'CEO, EduGlobal Consulting'
-    },
-    {
-      name: 'Dr. Sarah Williams',
-      position: 'Board Member',
-      background: 'International Baccalaureate Consultant'
-    },
-    {
-      name: 'Amb. (Rev.) Peter Okonkwo',
-      position: 'Board Member',
-      background: 'Clergy and Community Leader'
+      name: 'Community Stewardship',
+      position: 'Board Responsibility',
+      background: 'Encourages responsible leadership and service to learners and families.'
     }
   ];
 

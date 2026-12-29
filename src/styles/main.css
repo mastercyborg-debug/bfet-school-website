@@ -20,7 +20,7 @@
 
   /* Text colours */
   --dark: #27313b;
-  --muted: #64748B;
+  --muted: #64748b;
 
   /* Bootstrap colour overrides */
   --bs-primary: #184c2f;
@@ -66,15 +66,37 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
+  overflow-x: hidden;
+}
+
+.skip-link {
+  position: fixed;
+  left: 12px;
+  top: -60px;
+  z-index: 2000;
+  padding: 10px 14px;
+  background: var(--bfet-white);
+  color: var(--bfet-secondary);
+  border: 2px solid var(--bfet-gold);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+#main-content:focus {
+  outline: none;
 }
 
 body {
   overflow-x: hidden;
-  background-color: var(--bfet-light);
+  background-color: var(--bfet-white);
   font-family: var(--font-body);
-  font-size: 18px;
-  font-weight: 500;
-  line-height: 1.7;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
   color: var(--dark);
 }
 
@@ -127,8 +149,8 @@ h6 {
 }
 
 p {
-  font-size: 1.125rem;
-  line-height: 1.8;
+  font-size: 1rem;
+  line-height: 1.75;
 }
 
 small {

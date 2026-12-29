@@ -1,22 +1,22 @@
 function SchoolHistory() {
   const milestones = [
     {
-      year: '1992',
-      title: 'The Beginning',
+      year: 'Crèche',
+      title: 'A Nurturing Beginning',
       description:
-        'BFET Schools was founded by visionary educators with a commitment to providing quality education. The school began with 30 students in a modest building in Ikeja GRA.'
+        'Our earliest learners receive individualized attention in a safe, loving environment.'
     },
     {
-      year: 'Growth',
-      title: 'Expanding Our Reach',
+      year: 'Pre-School & Primary',
+      title: 'Building Strong Foundations',
       description:
-        'Over the years, the school developed its educational programmes, strengthened its learning environment and expanded its presence.'
+        'Play-based learning and core subjects develop literacy, numeracy, character and confidence.'
     },
     {
-      year: 'Today',
-      title: 'A Growing Educational Community',
+      year: 'College',
+      title: 'Preparing for the Future',
       description:
-        'BFET Schools now operates across four campuses in Lagos, continuing its commitment to academic development, character formation and lifelong learning.'
+        'Secondary learners follow IGCSE and WASSCE pathways supported by mentoring and career guidance.'
     }
   ];
 
@@ -57,10 +57,7 @@ function SchoolHistory() {
             its commitment to academic excellence, strong values and
             meaningful contributions to society.
           </p>
-          <strong>5,000+ Alumni Worldwide</strong>
-          <span className="history-note">
-            *Alumni figure is provisional and should be confirmed before publication.
-          </span>
+          <strong>Learning from Crèche to College</strong>
         </div>
 
       </div>

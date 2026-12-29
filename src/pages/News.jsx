@@ -2,6 +2,7 @@ import { CalendarDays } from 'lucide-react';
 import carimg1 from '../assets/images/staff/carimg1.optimized.webp';
 import carimg2 from '../assets/images/staff/carimg2.optimized.webp';
 import carimg3 from '../assets/images/staff/carimg3.optimized.webp';
+import heroImage from '../assets/images/hero/hero1.optimized.webp';
 
 const newsItems = [
   { image: carimg1, category: 'School News', title: 'Creating a Better Learning Experience', text: 'BFET Schools continues to strengthen its learning environment, teaching resources and community support.' },
@@ -12,7 +13,7 @@ const newsItems = [
 function News() {
   return (
     <main>
-      <section className="about-hero" style={{ backgroundImage: "url('/images/hero1.webp')" }}>
+      <section className="about-hero" style={{ backgroundImage: `url(${heroImage})` }}>
         <div className="about-hero-overlay">
           <div className="container text-center">
             <span className="about-hero-label">SCHOOL UPDATES</span>

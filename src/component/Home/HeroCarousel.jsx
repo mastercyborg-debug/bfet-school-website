@@ -2,6 +2,7 @@
 import hero1 from '../../assets/images/hero/hero1.optimized.webp';
 import hero2 from '../../assets/images/hero/hero2.optimized.webp';
 import hero3 from '../../assets/images/hero/hero3.optimized.webp';
+import { Link } from 'react-router-dom';
 function HeroCarousel() {
   return (
     <div
@@ -32,9 +33,9 @@ function HeroCarousel() {
                 <p>
                   Building confident, creative and future-ready learners.
                 </p>
-                <a href="#contact" className="btn btn-primary">
+                <Link to="/admissions" className="btn btn-primary">
                   Explore Admissions
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -55,9 +56,9 @@ function HeroCarousel() {
                 <p>
                   Inspiring excellence through quality education and innovation.
                 </p>
-                <a href="#about" className="btn btn-primary">
+                <Link to="/about" className="btn btn-primary">
                   Discover More
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -73,13 +74,13 @@ function HeroCarousel() {
             />
             <div className="hero-overlay">
               <div className="container">
-                <h1>State-of-the-Art Learning</h1>
+                <h1>A Complete School Experience</h1>
                 <p>
-                  STEM labs, art studios, sports excellence and global certifications.
+                  Academics, sports, the arts and clubs that develop the whole learner.
                 </p>
-                <a href="#features" className="btn btn-primary">
+                <Link to="/gallery" className="btn btn-primary">
                   Explore Our Facilities
-                </a>
+                </Link>
               </div>
             </div>
           </div>

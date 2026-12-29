@@ -2,6 +2,7 @@ import carimg1 from '../assets/images/staff/carimg1.optimized.webp';
 import carimg2 from '../assets/images/staff/carimg2.optimized.webp';
 import carimg3 from '../assets/images/staff/carimg3.optimized.webp';
 import carimg4 from '../assets/images/staff/carimg4.optimized.webp';
+import heroImage from '../assets/images/hero/hero1.optimized.webp';
 
 const staffMembers = [
   { name: 'School Director', role: 'School Leadership', image: carimg1 },
@@ -13,7 +14,7 @@ const staffMembers = [
 function Staff() {
   return (
     <main>
-      <section className="about-hero" style={{ backgroundImage: "url('/images/hero1.webp')" }}>
+      <section className="about-hero" style={{ backgroundImage: `url(${heroImage})` }}>
         <div className="about-hero-overlay">
           <div className="container text-center">
             <span className="about-hero-label">MEET OUR COMMUNITY</span>

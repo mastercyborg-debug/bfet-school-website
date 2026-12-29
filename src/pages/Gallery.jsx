@@ -4,6 +4,7 @@ import hero3 from '../assets/images/hero/hero3.optimized.webp';
 import hero4 from '../assets/images/hero/hero4.optimized.webp';
 import hero5 from '../assets/images/hero/hero5.optimized.webp';
 import carimg1 from '../assets/images/staff/carimg1.optimized.webp';
+import heroImage from '../assets/images/hero/hero1.optimized.webp';
 
 const galleryImages = [
   { src: hero1, alt: 'BFET Schools learning environment' },
@@ -24,7 +25,7 @@ const lifeAtBfet = {
 function Gallery() {
   return (
     <main>
-      <section className="about-hero" style={{ backgroundImage: "url('/images/hero1.webp')" }}>
+      <section className="about-hero" style={{ backgroundImage: `url(${heroImage})` }}>
         <div className="about-hero-overlay">
           <div className="container text-center">
             <span className="about-hero-label">LIFE AT BFET</span>

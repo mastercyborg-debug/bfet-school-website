@@ -27,8 +27,8 @@ function AboutSection() {
                 data-aos="zoom-in"
                 data-aos-delay="300"
               >
-                <h2>Since</h2>
-                <h3>2010</h3>
+                <h2>Programme</h2>
+                <h3>Crèche–College</h3>
               </div>
             </div>
           </div>
@@ -58,18 +58,15 @@ function AboutSection() {
               </h2>
 
               <p data-aos="fade-up" data-aos-delay="300">
-                Since 2010, BFET Schools has been committed to providing
-                holistic education that combines strong Nigerian values
-                with a global perspective.
+                BFET Schools provides education from Crèche through College,
+                combining strong Nigerian values with structured academic
+                learning and personal development.
               </p>
 
               <p data-aos="fade-up" data-aos-delay="400">
-                Our structured yet nurturing learning environment helps
-                every child discover and develop their unique potential.
-                With a teacher-to-student ratio of 1:12, personalised
-                mentoring and a vibrant co-curricular programme, we
-                support learners in becoming confident, compassionate
-                and responsible individuals.
+                Our learning environment supports children through every stage,
+                with primary and secondary pathways, character education,
+                enrichment programmes and co-curricular activities.
               </p>
 
               {/* School Highlights */}
@@ -81,8 +78,8 @@ function AboutSection() {
                   data-aos-delay="500"
                 >
                   <div className="about-highlight">
-                    <h3>1:12</h3>
-                    <p>Teacher-Student Ratio</p>
+                    <h3>Crèche–College</h3>
+                    <p>Complete Learning Pathway</p>
                   </div>
                 </div>
 
@@ -92,8 +89,8 @@ function AboutSection() {
                   data-aos-delay="600"
                 >
                   <div className="about-highlight">
-                    <h3>2010</h3>
-                    <p>Established</p>
+                    <h3>IGCSE & WASSCE</h3>
+                    <p>Examination Pathways</p>
                   </div>
                 </div>
 

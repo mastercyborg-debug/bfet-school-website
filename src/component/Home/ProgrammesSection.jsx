@@ -3,8 +3,8 @@ import { Baby, Blocks, GraduationCap, School } from 'lucide-react';
 
 function ProgrammesSection() {
   const programmes = [
-    { icon: Baby, title: 'Crèche Programme', detail: 'Age Group: 6 months – 18 months' },
-    { icon: Blocks, title: 'Pre-School', detail: 'Age Group: 18 months – 5 years' },
+    { icon: Baby, title: 'Crèche Programme', detail: 'Age Group: 6 months – 1 year 6 months' },
+    { icon: Blocks, title: 'Pre-School', detail: 'Age Group: 1 year 6 months – 5 years' },
     { icon: School, title: 'Primary School', detail: 'Year 1 – 6' },
     { icon: GraduationCap, title: 'College', detail: 'Year 7 – 12 (JSS 1–3, SSS 1–3)' }
   ];

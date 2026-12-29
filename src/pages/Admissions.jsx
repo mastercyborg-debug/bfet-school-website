@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, ClipboardCheck, FileText, GraduationCap, Phone } from 'lucide-react';
+import heroImage from '../assets/images/hero/hero1.optimized.webp';
 
 function Admissions() {
   const steps = [
@@ -18,7 +19,7 @@ function Admissions() {
 
   return (
     <main>
-      <section className="about-hero" style={{ backgroundImage: "url('/images/hero1.webp')" }}>
+      <section className="about-hero" style={{ backgroundImage: `url(${heroImage})` }}>
         <div className="about-hero-overlay">
           <div className="container text-center">
             <span className="about-hero-label">JOIN BFET SCHOOLS</span>
@@ -32,7 +33,7 @@ function Admissions() {
         <div className="row g-5 align-items-center">
           <div className="col-lg-7">
             <span className="section-label">ADMISSION PROCESS</span>
-            <h2 className="section-title mt-2">Four simple steps</h2>
+            <h2 className="section-title mt-2">Five application steps</h2>
             <p>We welcome families seeking quality education, strong values and a supportive learning environment for their children.</p>
           </div>
           <div className="col-lg-5">

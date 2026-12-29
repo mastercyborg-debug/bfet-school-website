@@ -79,17 +79,17 @@
 
 /* Apply Now Button */
 .apply-btn {
-    background-color: #D4AF37;
-    color: #17202A;
-    border: 1px solid #D4AF37;
-    font-weight: 600;
-    transition: all 0.3s ease;
+  background-color: #d4af37;
+  color: #17202a;
+  border: 1px solid #d4af37;
+  font-weight: 600;
+  transition: all 0.3s ease;
 }
 
 .apply-btn:hover {
-    background-color: #B8962E;
-    border-color: #B8962E;
-    color: #17202A;
+  background-color: #b8962e;
+  border-color: #b8962e;
+  color: #17202a;
 }
 /* About Hero Section */
 
@@ -102,10 +102,7 @@
 
 .about-hero-overlay {
   min-height: 380px;
-  background: linear-gradient(
-    rgba(22, 46, 68, 0.75),
-    rgba(22, 46, 68, 0.75)
-  );
+  background: linear-gradient(rgba(22, 46, 68, 0.75), rgba(22, 46, 68, 0.75));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -143,7 +140,6 @@
   }
 }
 
-
 /* School Overview */
 .school-overview {
   background-color: var(--light);
@@ -164,7 +160,7 @@
 }
 
 .school-overview p {
-  color: #30343B;
+  color: #30343b;
   font-size: 17px;
   line-height: 1.8;
 }
@@ -235,7 +231,9 @@
   background: var(--light);
   border-radius: 8px;
   border-top: 4px solid var(--primary);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .vision-card:hover {
@@ -272,7 +270,7 @@
 }
 
 .vision-card p {
-  color: #30343B;
+  color: #30343b;
   font-size: 16px;
   line-height: 1.8;
   margin-bottom: 0;
@@ -684,7 +682,9 @@
   background: #fff;
   border-radius: 9px;
   overflow: hidden;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .facility-showcase:hover {
@@ -718,19 +718,19 @@
 
 /* Placeholder colours */
 .facility-green {
-  background: #184C2F;
+  background: #184c2f;
 }
 
 .facility-blue {
-  background: #162E44;
+  background: #162e44;
 }
 
 .facility-gold {
-  background: #A87920;
+  background: #a87920;
 }
 
 .facility-red {
-  background: #9F2E1E;
+  background: #9f2e1e;
 }
 
 .facility-details {
@@ -808,14 +808,13 @@
   }
 }
 
-
 .principals-desk {
   background: #fff;
 }
 
 .principal-portrait {
   min-height: 480px;
-  background: linear-gradient(145deg, #184C2F, #162E44);
+  background: linear-gradient(145deg, #184c2f, #162e44);
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -829,7 +828,7 @@
 .principal-initials {
   width: 150px;
   height: 150px;
-  border: 2px solid rgba(255,255,255,.6);
+  border: 2px solid rgba(255, 255, 255, 0.6);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -842,7 +841,7 @@
 
 .principal-portrait span {
   font-size: 15px;
-  color: rgba(255,255,255,.85);
+  color: rgba(255, 255, 255, 0.85);
 }
 
 .principal-quote {
@@ -901,8 +900,6 @@
   }
 }
 
-
-
 .board-section {
   background: var(--light);
 }
@@ -927,7 +924,9 @@
   padding: 25px 20px;
   background: #fff;
   border-bottom: 1px solid #e5e8eb;
-  transition: background .3s ease, transform .3s ease;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
 }
 
 .board-member:first-child {
@@ -1055,10 +1054,7 @@
 
 .academics-hero-overlay {
   min-height: 380px;
-  background: linear-gradient(
-    rgba(22, 46, 68, 0.78),
-    rgba(22, 46, 68, 0.78)
-  );
+  background: linear-gradient(rgba(22, 46, 68, 0.78), rgba(22, 46, 68, 0.78));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1175,14 +1171,14 @@
   align-items: flex-start;
   gap: 18px;
   padding: 22px 0;
-  border-top: 1px solid rgba(255,255,255,.15);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .certification-icon {
   min-width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: rgba(255,255,255,.1);
+  background: rgba(255, 255, 255, 0.1);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1245,7 +1241,7 @@
   justify-content: center;
   overflow: hidden;
   border-radius: 10px;
-  background: linear-gradient(145deg, #184C2F, #162E44);
+  background: linear-gradient(145deg, #184c2f, #162e44);
 }
 
 .creche-image-content {
@@ -1505,7 +1501,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(255,255,255,.1);
+  background: rgba(255, 255, 255, 0.1);
   border-radius: 50%;
   color: var(--gold);
   font-size: 25px;
@@ -1640,7 +1636,7 @@
   align-items: center;
   gap: 12px;
   padding: 13px;
-  background: rgba(255,255,255,.08);
+  background: rgba(255, 255, 255, 0.08);
   border-radius: 5px;
 }
 
@@ -1750,7 +1746,7 @@
 
 .primary-values span {
   padding: 10px 15px;
-  background: rgba(255,255,255,.1);
+  background: rgba(255, 255, 255, 0.1);
   color: #fff;
   border-radius: 4px;
   font-size: 14px;
@@ -1875,7 +1871,7 @@
 
 .college-stage {
   padding: 20px 0;
-  border-top: 1px solid rgba(255,255,255,.15);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .college-stage span {
@@ -2059,7 +2055,9 @@
   border-radius: 12px;
   border-bottom: 4px solid var(--gold);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .learning-approach-card:hover {
@@ -2112,7 +2110,6 @@
   }
 }
 
-
 /*Academic Achievement*/
 
 .academic-achievements {
@@ -2140,7 +2137,9 @@
   padding: 35px 30px;
   border-radius: 12px;
   border: 1px solid rgba(22, 46, 68, 0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .achievement-card:hover {

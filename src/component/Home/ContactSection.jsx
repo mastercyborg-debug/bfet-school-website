@@ -15,27 +15,15 @@ function ContactSection() {
     <section id="contact" className="container-xxl py-5">
       <div className="container">
 
-        {/* Section Heading */}
-        <div className="section-heading text-center mb-5">
-          <span className="section-label" data-aos="fade-up">
-            CONTACT US
-          </span>
-
-          <h2
-            className="mt-2 mb-3"
-            data-aos="fade-up"
-            data-aos-delay="150"
-          >
-            Get In Touch With Us
-          </h2>
-
-          <p data-aos="fade-up" data-aos-delay="250">
-            Have questions about admissions or our programmes?
-            We would be glad to hear from you.
-          </p>
-        </div>
-
-        <div className="row g-5">
+        <div className="row g-5 align-items-start">
+          <div className="col-12 mb-2">
+            <div className="section-heading contact-heading-wrap">
+              <span className="section-label" data-aos="fade-up">CONTACT US</span>
+              <h2 className="mt-3 mb-0" data-aos="fade-up" data-aos-delay="100">
+                Start a conversation
+              </h2>
+            </div>
+          </div>
 
           {/* Contact Information */}
           <div

@@ -1,5 +1,7 @@
 
 import { Award, School, ShieldCheck } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { ChalkboardTeacher } from '@phosphor-icons/react';
 
 function WhyChooseUs() {
@@ -34,63 +36,43 @@ function WhyChooseUs() {
     <section id="features" className="container-xxl py-5">
       <div className="container">
 
-        {/* Section Heading */}
-        <div className="section-heading text-center mb-5">
+        <div className="feature-layout row align-items-start g-5">
+          <div className="col-lg-4">
+            <div className="section-heading feature-heading">
+              <span className="section-label" data-aos="fade-up">WHY CHOOSE BFET</span>
+              <h2 className="mt-3 mb-4" data-aos="fade-up" data-aos-delay="100">
+                Quality education with purpose
+              </h2>
+              <p data-aos="fade-up" data-aos-delay="150">
+                An educational experience that builds knowledge, character and confidence.
+              </p>
+              <Link to="/about" className="feature-action" data-aos="fade-up" data-aos-delay="200">
+                Our approach <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
 
-          <span
-            className="section-label"
-            data-aos="fade-up"
-          >
-            WHY CHOOSE BFET
-          </span>
-
-          <h2
-            className="mt-2 mb-3"
-            data-aos="fade-up"
-            data-aos-delay="150"
-          >
-            Building Bright Futures Through Quality Education
-          </h2>
-
-          <p
-            data-aos="fade-up"
-            data-aos-delay="250"
-          >
-            At BFET Schools, we create an educational experience that
-            inspires curiosity, builds character and develops lifelong skills.
-          </p>
-
-        </div>
-
-        {/* Features Grid */}
-        <div className="row g-4">
+          <div className="col-lg-8">
+        <div className="feature-list">
           {features.map((feature, index) => {
             const Icon = feature.icon;
             return (
-              <div
-                className="col-md-6"
+              <article
+                className="feature-list-item"
                 key={feature.title}
                 data-aos="fade-up"
-                data-aos-delay={index * 150}
-                data-aos-duration="800"
+                data-aos-delay={index * 80}
               >
-                <div className="feature-card d-flex align-items-start p-4 h-100">
-                  <div
-                    className="feature-icon flex-shrink-0 me-4"
-                    data-aos="zoom-in"
-                    data-aos-delay={index * 150 + 200}
-                  >
-                    <Icon size={28} aria-hidden="true" />
-                  </div>
-
-                  <div>
-                    <h5 className="mb-2">{feature.title}</h5>
-                    <p className="mb-0">{feature.description}</p>
-                  </div>
+                <Icon className="feature-list-icon" size={28} aria-hidden="true" />
+                <div>
+                  <h3>{feature.title}</h3>
+                  <p>{feature.description}</p>
                 </div>
-              </div>
+              </article>
             );
           })}
+        </div>
+          </div>
         </div>
 
       </div>

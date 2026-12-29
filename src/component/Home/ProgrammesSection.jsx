@@ -1,5 +1,6 @@
 
-import { Baby, Blocks, GraduationCap, School } from 'lucide-react';
+import { ArrowRight, Baby, Blocks, GraduationCap, School } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 function ProgrammesSection() {
   const programmes = [
@@ -13,70 +14,47 @@ function ProgrammesSection() {
     <section id="programmes" className="container-xxl py-5">
       <div className="container">
 
-        {/* Section Heading */}
-        <div className="section-heading text-center mb-5">
+        <div className="programme-layout row align-items-start g-5">
+          <div className="col-lg-4">
+            <div className="section-heading programme-heading">
+              <span className="section-label" data-aos="fade-up">WHAT WE OFFER</span>
+              <h2 className="mt-3 mb-4" data-aos="fade-up" data-aos-delay="100">
+                Learning from Crèche to College
+              </h2>
+              <p data-aos="fade-up" data-aos-delay="150">
+                Four stages of learning with a clear progression from early childhood
+                through secondary education.
+              </p>
+              <Link to="/academics" className="programme-action" data-aos="fade-up" data-aos-delay="200">
+                Explore Academics <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
 
-          <span
-            className="section-label"
-            data-aos="fade-up"
-          >
-            WHAT WE OFFER
-          </span>
-
-          <h2
-            className="mt-2 mb-3"
-            data-aos="fade-up"
-            data-aos-delay="150"
-          >
-            Discover Our Learning Programmes
-          </h2>
-
-          <p
-            className="mx-auto"
-            data-aos="fade-up"
-            data-aos-delay="250"
-          >
-            Explore our educational programmes, thoughtfully designed
-            to nurture academic excellence, creativity and personal
-            development at every stage of learning.
-          </p>
-        </div>
-
-        {/* Programme Cards */}
-        <div className="row g-4">
+          <div className="col-lg-8">
+        <div className="programme-list">
           {programmes.map((programme, index) => {
             const Icon = programme.icon;
             return (
-              <div
-                className="col-lg-3 col-sm-6"
+              <Link
+                className="programme-list-item"
+                to="/academics"
                 data-aos="fade-up"
-                data-aos-delay={index * 150}
-                data-aos-duration="800"
+                data-aos-delay={index * 80}
                 key={programme.title}
               >
-                <div className="service-item text-center pt-3">
-                  <div className="p-4">
-                    <Icon
-                      className="text-primary mb-4"
-                      size={48}
-                      strokeWidth={1.8}
-                      aria-hidden="true"
-                    />
-
-                    <h5 className="mb-3">
-                      {programme.title}
-                    </h5>
-
-                    <p>{programme.detail}</p>
-
-                    <span className="text-primary fw-bold">
-                      Learn More →
-                    </span>
-                  </div>
-                </div>
-              </div>
+                <span className="programme-number">0{index + 1}</span>
+                <Icon className="programme-icon" size={30} strokeWidth={1.7} aria-hidden="true" />
+                <span className="programme-copy">
+                  <h3>{programme.title}</h3>
+                  <p>{programme.detail}</p>
+                </span>
+                <ArrowRight className="programme-arrow" size={20} aria-hidden="true" />
+              </Link>
             );
           })}
+        </div>
+          </div>
         </div>
 
       </div>

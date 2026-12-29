@@ -1,5 +1,5 @@
 
-import bfetlogo from "../../assets/bfetlogo.optimized.png";
+import aboutImage from "../../assets/images/hero/hero2.optimized.webp";
 import { Link } from "react-router-dom";
 import { ArrowRight } from 'lucide-react';
 
@@ -17,19 +17,13 @@ function AboutSection() {
           >
             <div className="about-image-wrapper">
               <img
-                src={bfetlogo}
-                alt="BFET Schools logo"
+                src={aboutImage}
+                alt="Learners at BFET Schools"
                 className="about-image img-fluid"
+                loading="lazy"
+                decoding="async"
               />
 
-              <div
-                className="about-experience"
-                data-aos="zoom-in"
-                data-aos-delay="300"
-              >
-                <h2>Programme</h2>
-                <h3>Crèche–College</h3>
-              </div>
             </div>
           </div>
 

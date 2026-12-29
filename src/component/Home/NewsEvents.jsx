@@ -65,13 +65,13 @@ function NewsEvents() {
         <div className="row g-4">
           {newsItems.map((item, index) => (
             <div
-              className="col-lg-4 col-md-6"
+              className={index === 0 ? 'col-lg-7' : 'col-lg-5'}
               key={item.title}
               data-aos="fade-up"
               data-aos-delay={index * 150}
               data-aos-duration="800"
             >
-              <div className="news-card h-100">
+              <div className={`news-card h-100 ${index === 0 ? 'news-card-featured' : ''}`}>
 
                 <div className="news-image">
                   <img

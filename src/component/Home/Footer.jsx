@@ -23,7 +23,7 @@ const programmeLinks = [
 
 return (
 <>
-<footer className="container-fluid footer mt-5 py-5">
+<footer className="container-fluid footer mt-0 py-5">
 <div className="container">
 <div className="row g-5">
 
@@ -38,7 +38,7 @@ return (
 
           <p className="footer-contact">
             <MapPin size={16} aria-hidden="true" />
-            <span>Primary: 14-16 Olusegun Anjorin Street, Hiltop Estate, Iyana-Ipaja.</span><br /><span>College: 18 Ero Family Street, Aboru, Iyana-Ipaja.</span>
+            <span><strong>Primary:</strong> 14-16 Olusegun Anjorin Street, Hiltop Estate, Iyana-Ipaja.<br /><strong>College:</strong> 18 Ero Family Street, Aboru, Iyana-Ipaja.</span>
           </p>
 
           <p className="footer-contact">

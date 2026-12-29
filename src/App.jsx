@@ -17,6 +17,9 @@ const Academics = lazy(() => import('./pages/Academics.jsx'));
 const Admissions = lazy(() => import('./pages/Admissions.jsx'));
 const News = lazy(() => import('./pages/News.jsx'));
 const Contact = lazy(() => import('./pages/Contact.jsx'));
+const Staff = lazy(() => import('./pages/Staff.jsx'));
+const Gallery = lazy(() => import('./pages/Gallery.jsx'));
+const NotFound = lazy(() => import('./pages/NotFound.jsx'));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -54,6 +57,9 @@ function App() {
           <Route path="/admissions" element={<Admissions />} />
           <Route path="/news" element={<News />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/staff" element={<Staff />} />
+          <Route path="/gallery" element={<Gallery />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
 

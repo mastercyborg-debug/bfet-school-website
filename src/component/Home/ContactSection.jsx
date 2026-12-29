@@ -2,6 +2,15 @@
 import { Clock3, Mail, MapPin, Phone, Send } from 'lucide-react';
 
 function ContactSection() {
+  function handleSubmit(event) {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    const message = encodeURIComponent(
+      `Hello BFET Schools,\n\nName: ${form.get('name')}\nEmail: ${form.get('email')}\nSubject: ${form.get('subject')}\n\n${form.get('message')}`,
+    );
+    window.open(`https://wa.me/234808488729?text=${message}`, '_blank', 'noopener,noreferrer');
+  }
+
   return (
     <section id="contact" className="container-xxl py-5">
       <div className="container">
@@ -118,7 +127,7 @@ function ContactSection() {
                 Send Us A Message
               </h4>
 
-              <form onSubmit={(event) => event.preventDefault()}>
+              <form onSubmit={handleSubmit}>
                 <div className="row g-3">
 
                   <div className="col-md-6">
@@ -127,6 +136,7 @@ function ContactSection() {
                     </label>
                     <input
                       id="contactName"
+                      name="name"
                       type="text"
                       className="form-control"
                       placeholder="Enter your name"
@@ -140,6 +150,7 @@ function ContactSection() {
                     </label>
                     <input
                       id="contactEmail"
+                      name="email"
                       type="email"
                       className="form-control"
                       placeholder="Enter your email"
@@ -153,6 +164,7 @@ function ContactSection() {
                     </label>
                     <input
                       id="contactSubject"
+                      name="subject"
                       type="text"
                       className="form-control"
                       placeholder="Message subject"
@@ -166,6 +178,7 @@ function ContactSection() {
                     </label>
                     <textarea
                       id="contactMessage"
+                      name="message"
                       className="form-control"
                       rows="6"
                       placeholder="Write your message here..."
@@ -178,7 +191,7 @@ function ContactSection() {
                       className="btn contact-submit-btn w-100 py-3"
                       type="submit"
                     >
-                      Send Message
+                      Send via WhatsApp
                       <Send className="ms-2" size={16} aria-hidden="true" />
                     </button>
                   </div>
@@ -187,8 +200,7 @@ function ContactSection() {
               </form>
 
               <small className="text-muted d-block mt-3">
-                This form is currently a design prototype.
-                Messages are not yet submitted or delivered.
+                Submitting opens WhatsApp with your message ready to send.
               </small>
 
             </div>

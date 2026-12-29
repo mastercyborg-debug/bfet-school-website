@@ -1,12 +1,6 @@
 import { Link } from 'react-router-dom';
 import schoolLogo from '../../assets/bfetlogo.png';
 import { ChevronRight, Clock3, MapPin, Phone } from 'lucide-react';
-import {
-  FacebookLogo,
-  InstagramLogo,
-  XLogo,
-  YoutubeLogo,
-} from '@phosphor-icons/react';
 
 function Footer() {
 const currentYear = new Date().getFullYear();
@@ -103,26 +97,6 @@ return (
             Stay informed about school news, announcements
             and upcoming activities.
           </p>
-
-          <h6 className="text-white mt-4 mb-3">Follow Us</h6>
-
-          <div className="footer-social">
-            <a href="#" aria-label="Facebook">
-              <FacebookLogo size={18} weight="fill" aria-hidden="true" />
-            </a>
-
-            <a href="#" aria-label="Instagram">
-              <InstagramLogo size={18} weight="fill" aria-hidden="true" />
-            </a>
-
-            <a href="#" aria-label="X">
-              <XLogo size={18} weight="fill" aria-hidden="true" />
-            </a>
-
-            <a href="#" aria-label="YouTube">
-              <YoutubeLogo size={18} weight="fill" aria-hidden="true" />
-            </a>
-          </div>
         </div>
 
       </div>

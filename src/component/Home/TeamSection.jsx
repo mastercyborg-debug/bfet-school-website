@@ -1,5 +1,4 @@
 
-import { FacebookLogo, InstagramLogo, TwitterLogo } from '@phosphor-icons/react';
 import carimg1 from '../../assets/images/staff/carimg1.webp';
 import carimg2 from '../../assets/images/staff/carimg2.webp';
 import carimg3 from '../../assets/images/staff/carimg3.webp';
@@ -9,34 +8,22 @@ const teamMembers = [
   {
     name: 'The School Director',
     role: 'School Director',
-    image: carimg1,
-    facebook: '#',
-    twitter: '#',
-    instagram: '#'
+    image: carimg1
   },
   {
     name: 'Head of Academics',
     role: 'Head of Academics',
-    image: carimg2,
-    facebook: '#',
-    twitter: '#',
-    instagram: '#'
+    image: carimg2
   },
   {
     name: 'Senior Teacher',
     role: 'Senior Teacher',
-    image: carimg3,
-    facebook: '#',
-    twitter: '#',
-    instagram: '#'
+    image: carimg3
   },
   {
     name: 'Administrator',
     role: 'Administrator',
-    image: carimg4,
-    facebook: '#',
-    twitter: '#',
-    instagram: '#'
+    image: carimg4
   }
 ];
 
@@ -96,33 +83,6 @@ function TeamSection() {
                     width="400"
                     height="600"
                   />
-                </div>
-
-                {/* Social Media */}
-                <div className="team-social">
-                  <a
-                    href={member.facebook}
-                    aria-label={`${member.name} Facebook`}
-                    className="team-social-link"
-                  >
-                    <FacebookLogo size={16} weight="fill" aria-hidden="true" />
-                  </a>
-
-                  <a
-                    href={member.twitter}
-                    aria-label={`${member.name} Twitter`}
-                    className="team-social-link"
-                  >
-                    <TwitterLogo size={16} weight="fill" aria-hidden="true" />
-                  </a>
-
-                  <a
-                    href={member.instagram}
-                    aria-label={`${member.name} Instagram`}
-                    className="team-social-link"
-                  >
-                    <InstagramLogo size={16} weight="fill" aria-hidden="true" />
-                  </a>
                 </div>
 
                 {/* Staff Information */}
